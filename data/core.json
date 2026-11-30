@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T13:30:18.118Z",
+  "updatedAt": "2026-11-30T15:37:37.159Z",
   "core": [
     {
       "id": "41c3acd6b81b746279f0dbb0f4052d8bef9f1c95",
@@ -1349,7 +1349,7 @@
       "doi": "10.48550/arXiv.2509.20045",
       "arxivId": "2509.20045",
       "pdf": null,
-      "citationCount": 20,
+      "citationCount": 21,
       "referenceCount": 41,
       "influentialCitationCount": 1,
       "source": "https://arxiv.org/abs/2509.20045",
@@ -1715,7 +1715,7 @@
       "pdf": "https://aclanthology.org/2024.naacl-long.445.pdf",
       "citationCount": 62,
       "referenceCount": 57,
-      "influentialCitationCount": 5,
+      "influentialCitationCount": 4,
       "source": "https://arxiv.org/abs/2311.08089",
       "addedAt": "2026-09-23",
       "score": 12.5
@@ -2185,7 +2185,7 @@
       "doi": null,
       "arxivId": null,
       "pdf": null,
-      "citationCount": 15,
+      "citationCount": 16,
       "referenceCount": 35,
       "influentialCitationCount": 0,
       "source": "https://www.semanticscholar.org/paper/37acde6b15451a15e818baed703d49a1aaf6bf59",
@@ -2812,7 +2812,7 @@
         "D. Shah",
         "A. Kani",
         "Luis Frentzen Salim",
-        "P. Gavrikov",
+        "Paul Gavrikov",
         "Bello Bello",
         "Ayush Munot",
         "A. Garg",
