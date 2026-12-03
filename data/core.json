@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:49:28.820Z",
+  "updatedAt": "2026-12-03T04:04:26.613Z",
   "core": [
     {
       "id": "41c3acd6b81b746279f0dbb0f4052d8bef9f1c95",
@@ -1143,12 +1143,12 @@
       "topAuthors": [
         {
           "name": "Tat-Seng Chua",
-          "hIndex": 35,
+          "hIndex": 36,
           "authorId": "2257036129"
         },
         {
           "name": "Xiang Wang",
-          "hIndex": 18,
+          "hIndex": 19,
           "authorId": "2257436645"
         }
       ],
@@ -1161,7 +1161,7 @@
       "doi": "10.48550/arXiv.2601.14050",
       "arxivId": "2601.14050",
       "pdf": null,
-      "citationCount": 16,
+      "citationCount": 17,
       "referenceCount": 45,
       "influentialCitationCount": 0,
       "source": "Understanding Multilingualism in Mixture-of-Experts LLMs: Routing Mechanism, Expert Specialization, and Layerwise Steering",
@@ -1312,7 +1312,7 @@
       "doi": "10.48550/arXiv.2004.06748",
       "arxivId": "2004.06748",
       "pdf": "https://www.aclweb.org/anthology/2020.acl-main.754.pdf",
-      "citationCount": 123,
+      "citationCount": 124,
       "referenceCount": 45,
       "influentialCitationCount": 20,
       "source": "https://arxiv.org/abs/2004.06748",
@@ -1857,7 +1857,7 @@
       "topAuthors": [
         {
           "name": "Omer Levy",
-          "hIndex": 53,
+          "hIndex": 54,
           "authorId": "39455775"
         },
         {
@@ -2135,7 +2135,7 @@
       "topAuthors": [
         {
           "name": "Marine Carpuat",
-          "hIndex": 37,
+          "hIndex": 38,
           "authorId": "2954727"
         },
         {
@@ -2837,9 +2837,9 @@
         "Mike Zhang",
         "Marko Čuljak",
         "Kazuki Egashira",
-        "Kon Woo Kim",
+        "K. Kim",
         "D. Shah",
-        "Zi-Mu Wang",
+        "Zimu Wang",
         "Mateusz Lango",
         "Kamile Dementaviciute",
         "G. Rao",
@@ -3051,11 +3051,11 @@
       "publicationDate": "2026-06-14",
       "summary": "Fitting Multilingual-IRT on 25 LLMs across a total of 29 languages over two multilingual benchmarks covering different domains and task types shows that the fitted parameters support three practical applications: predicting performance on unobserved instances with up to 16% lower error than the strongest accuracy-based baseline, identifying translation errors across a wide distribution of languages, and recovering culture-specific items that non-parametric baselines miss.",
       "url": "https://www.semanticscholar.org/paper/508fc087c131c59d4903fd1e7404b72e8302ed5d",
-      "doi": "10.48550/arXiv.2606.15643",
+      "doi": "10.1162/TACL.a.831",
       "arxivId": "2606.15643",
-      "pdf": null,
+      "pdf": "https://doi.org/10.1162/tacl.a.831",
       "citationCount": 2,
-      "referenceCount": 50,
+      "referenceCount": 56,
       "influentialCitationCount": 0,
       "source": "https://arxiv.org/abs/2606.15643",
       "addedAt": "2026-09-23",
@@ -3212,7 +3212,7 @@
       "doi": "10.18653/v1/P18-1143",
       "arxivId": null,
       "pdf": "https://www.aclweb.org/anthology/P18-1143.pdf",
-      "citationCount": 185,
+      "citationCount": 186,
       "referenceCount": 42,
       "influentialCitationCount": 20,
       "source": "https://doi.org/10.18653/v1/P18-1143",
@@ -3254,7 +3254,7 @@
       "pdf": null,
       "citationCount": 116,
       "referenceCount": 52,
-      "influentialCitationCount": 15,
+      "influentialCitationCount": 16,
       "source": "https://arxiv.org/abs/2406.20052",
       "addedAt": "2026-09-23",
       "score": 12.5
@@ -3407,7 +3407,7 @@
       "doi": "10.18653/V1/2020.COLING-MAIN.313",
       "arxivId": null,
       "pdf": "https://www.aclweb.org/anthology/2020.coling-main.313.pdf",
-      "citationCount": 288,
+      "citationCount": 291,
       "referenceCount": 127,
       "influentialCitationCount": 31,
       "source": "https://doi.org/10.18653/V1/2020.COLING-MAIN.313",
