@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:28:13.021Z",
+  "updatedAt": "2026-12-06T13:38:52.426Z",
   "core": [
     {
       "id": "41c3acd6b81b746279f0dbb0f4052d8bef9f1c95",
@@ -1134,8 +1134,8 @@
       "authors": [
         "Yu-Xin Chen",
         "Zheng-Zhou Cai",
-        "Xiangtian Ji",
-        "Weixiang Zhao",
+        "Xiang-Tian Ji",
+        "Wei-Xiang Zhao",
         "An Zhang",
         "Xiang Wang",
         "Tat-Seng Chua"
@@ -1162,7 +1162,7 @@
       "arxivId": "2601.14050",
       "pdf": null,
       "citationCount": 17,
-      "referenceCount": 44,
+      "referenceCount": 45,
       "influentialCitationCount": 0,
       "source": "Understanding Multilingualism in Mixture-of-Experts LLMs: Routing Mechanism, Expert Specialization, and Layerwise Steering",
       "addedAt": "2026-09-23",
@@ -1236,7 +1236,7 @@
       "doi": "10.48550/arXiv.2502.10361",
       "arxivId": "2502.10361",
       "pdf": null,
-      "citationCount": 45,
+      "citationCount": 46,
       "referenceCount": 99,
       "influentialCitationCount": 6,
       "source": "https://arxiv.org/abs/2502.10361",
@@ -1753,7 +1753,7 @@
       "doi": "10.48550/arXiv.2010.05874",
       "arxivId": "2010.05874",
       "pdf": null,
-      "citationCount": 283,
+      "citationCount": 284,
       "referenceCount": 55,
       "influentialCitationCount": 35,
       "source": "https://arxiv.org/abs/2010.05874",
@@ -1995,7 +1995,7 @@
       "doi": "10.48550/arXiv.2405.14535",
       "arxivId": "2405.14535",
       "pdf": null,
-      "citationCount": 16,
+      "citationCount": 17,
       "referenceCount": 29,
       "influentialCitationCount": 0,
       "source": "https://arxiv.org/abs/2405.14535",
@@ -3407,7 +3407,7 @@
       "doi": "10.18653/V1/2020.COLING-MAIN.313",
       "arxivId": null,
       "pdf": "https://www.aclweb.org/anthology/2020.coling-main.313.pdf",
-      "citationCount": 293,
+      "citationCount": 295,
       "referenceCount": 127,
       "influentialCitationCount": 31,
       "source": "https://doi.org/10.18653/V1/2020.COLING-MAIN.313",
