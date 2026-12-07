@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T13:38:52.426Z",
+  "updatedAt": "2026-12-07T15:36:23.021Z",
   "core": [
     {
       "id": "41c3acd6b81b746279f0dbb0f4052d8bef9f1c95",
@@ -152,7 +152,7 @@
         "Johns Hopkins University"
       ],
       "year": 2026,
-      "venue": "Proceedings of the Eleventh Conference on Machine Translation",
+      "venue": "Conference on Machine Translation",
       "publicationDate": "2026-06-25",
       "summary": "The need to better design information flow in machine translation cascades for mitigating error propagation is emphasized, and a simple and actionable default strategy is provided: preserve the original user question until the end of the pipeline.",
       "url": "https://www.semanticscholar.org/paper/90773e1251c7f1841320f4e6ebf2bf3df8dedc71",
@@ -1361,13 +1361,13 @@
       "title": "Hyperpolyglot LLMs: Cross-Lingual Interpretability in Token Embeddings",
       "authors": [
         "Andrea Wen-Yi Wang",
-        "D. Mimno"
+        "David Mimno"
       ],
       "topAuthors": [
         {
-          "name": "D. Mimno",
-          "hIndex": 7,
-          "authorId": "2268205803"
+          "name": "David Mimno",
+          "hIndex": 33,
+          "authorId": "1705700"
         },
         {
           "name": "Andrea Wen-Yi Wang",
@@ -2311,9 +2311,9 @@
       "doi": "10.18653/v1/2024.findings-acl.925",
       "arxivId": "2402.18025",
       "pdf": "https://aclanthology.org/2024.findings-acl.925.pdf",
-      "citationCount": 21,
+      "citationCount": 22,
       "referenceCount": 38,
-      "influentialCitationCount": 1,
+      "influentialCitationCount": 2,
       "source": "https://arxiv.org/abs/2402.18025",
       "addedAt": "2026-09-23",
       "score": 25
@@ -2382,7 +2382,7 @@
         "CIS, LMU Munich"
       ],
       "year": 2026,
-      "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
       "publicationDate": "2026-05-26",
       "summary": "DATG, a Directed Acyclic Trace Graph framework that maps reasoning traces to language-independent mathematical anchors and dependencies, is introduced and Loop-Retry and Formula-Retry are proposed, two simple test-time controls targeting DATG-exposed failure modes that consistently improve target-language reasoning performance in low-resource languages.",
       "url": "https://www.semanticscholar.org/paper/7acbbdd68e7bd35b6073eb5a16b14fb60907f686",
@@ -3407,7 +3407,7 @@
       "doi": "10.18653/V1/2020.COLING-MAIN.313",
       "arxivId": null,
       "pdf": "https://www.aclweb.org/anthology/2020.coling-main.313.pdf",
-      "citationCount": 295,
+      "citationCount": 296,
       "referenceCount": 127,
       "influentialCitationCount": 31,
       "source": "https://doi.org/10.18653/V1/2020.COLING-MAIN.313",
