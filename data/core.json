@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:36:05.366Z",
+  "updatedAt": "2026-12-09T18:01:26.505Z",
   "core": [
     {
       "id": "41c3acd6b81b746279f0dbb0f4052d8bef9f1c95",
@@ -862,7 +862,7 @@
       "topAuthors": [
         {
           "name": "Ondrej Bojar",
-          "hIndex": 48,
+          "hIndex": 49,
           "authorId": "143832874"
         },
         {
@@ -938,7 +938,7 @@
       "topAuthors": [
         {
           "name": "Christof Monz",
-          "hIndex": 50,
+          "hIndex": 51,
           "authorId": "1696402"
         },
         {
@@ -1254,7 +1254,7 @@
       "topAuthors": [
         {
           "name": "Antonios Anastasopoulos",
-          "hIndex": 35,
+          "hIndex": 36,
           "authorId": "49513989"
         },
         {
@@ -1297,7 +1297,7 @@
         },
         {
           "name": "Xinyi Wang",
-          "hIndex": 42,
+          "hIndex": 43,
           "authorId": "3277494"
         }
       ],
@@ -1366,7 +1366,7 @@
       "topAuthors": [
         {
           "name": "David Mimno",
-          "hIndex": 33,
+          "hIndex": 41,
           "authorId": "1705700"
         },
         {
@@ -1386,7 +1386,7 @@
       "doi": "10.18653/v1/2023.emnlp-main.71",
       "arxivId": "2311.18034",
       "pdf": "https://aclanthology.org/2023.emnlp-main.71.pdf",
-      "citationCount": 27,
+      "citationCount": 28,
       "referenceCount": 31,
       "influentialCitationCount": 1,
       "source": "https://arxiv.org/abs/2311.18034",
@@ -1572,18 +1572,18 @@
       "topAuthors": [
         {
           "name": "Hinrich Schutze",
-          "hIndex": 22,
+          "hIndex": 23,
           "authorId": "2130001188"
         },
         {
-          "name": "Yihong Liu",
-          "hIndex": 12,
-          "authorId": "2107995084"
+          "name": "Ercong Nie",
+          "hIndex": 13,
+          "authorId": "2197254657"
         }
       ],
       "affiliations": [
         "LMU Munich",
-        "CIS, LMU Munich"
+        "Centre for Information and Language Processing, LMU Munich"
       ],
       "year": 2025,
       "venue": "Conference on Empirical Methods in Natural Language Processing",
@@ -1753,7 +1753,7 @@
       "doi": "10.48550/arXiv.2010.05874",
       "arxivId": "2010.05874",
       "pdf": null,
-      "citationCount": 284,
+      "citationCount": 285,
       "referenceCount": 55,
       "influentialCitationCount": 35,
       "source": "https://arxiv.org/abs/2010.05874",
@@ -1783,7 +1783,7 @@
         },
         {
           "name": "Zuo-Zhu Liu",
-          "hIndex": 14,
+          "hIndex": 15,
           "authorId": "2258784763"
         }
       ],
@@ -2254,7 +2254,7 @@
         },
         {
           "name": "Bryan Li",
-          "hIndex": 10,
+          "hIndex": 11,
           "authorId": "82630293"
         }
       ],
@@ -2290,7 +2290,7 @@
       "topAuthors": [
         {
           "name": "Lei Li",
-          "hIndex": 64,
+          "hIndex": 65,
           "authorId": "143900005"
         },
         {
@@ -2369,12 +2369,12 @@
       "topAuthors": [
         {
           "name": "Hinrich Schutze",
-          "hIndex": 22,
+          "hIndex": 23,
           "authorId": "2130001188"
         },
         {
           "name": "Zhou-Jun Li",
-          "hIndex": 21,
+          "hIndex": 22,
           "authorId": "2258837278"
         }
       ],
@@ -2613,13 +2613,13 @@
         },
         {
           "name": "Hinrich Schutze",
-          "hIndex": 22,
+          "hIndex": 23,
           "authorId": "2130001188"
         }
       ],
       "affiliations": [
-        "CIS, LMU Munich",
-        "Centre for Information and Language Processing, LMU Munich"
+        "Centre for Information and Language Processing, LMU Munich",
+        "CIS, LMU Munich"
       ],
       "year": 2025,
       "venue": "Annual Meeting of the Association for Computational Linguistics",
@@ -2629,7 +2629,7 @@
       "doi": "10.48550/arXiv.2504.04264",
       "arxivId": "2504.04264",
       "pdf": null,
-      "citationCount": 69,
+      "citationCount": 70,
       "referenceCount": 32,
       "influentialCitationCount": 7,
       "source": "https://arxiv.org/abs/2504.04264",
@@ -2993,12 +2993,12 @@
       "topAuthors": [
         {
           "name": "J. Tiedemann",
-          "hIndex": 55,
+          "hIndex": 56,
           "authorId": "143675545"
         },
         {
           "name": "Christof Monz",
-          "hIndex": 50,
+          "hIndex": 51,
           "authorId": "1696402"
         }
       ],
@@ -3192,7 +3192,7 @@
       "topAuthors": [
         {
           "name": "Monojit Choudhury",
-          "hIndex": 40,
+          "hIndex": 41,
           "authorId": "143990839"
         },
         {
@@ -3252,7 +3252,7 @@
       "doi": "10.48550/arXiv.2406.20052",
       "arxivId": "2406.20052",
       "pdf": null,
-      "citationCount": 118,
+      "citationCount": 122,
       "referenceCount": 52,
       "influentialCitationCount": 16,
       "source": "https://arxiv.org/abs/2406.20052",
@@ -3378,7 +3378,7 @@
       "doi": null,
       "arxivId": "2410.14387",
       "pdf": null,
-      "citationCount": 27,
+      "citationCount": 28,
       "referenceCount": 0,
       "influentialCitationCount": 1,
       "source": "https://arxiv.org/abs/2410.14387",
@@ -3407,7 +3407,7 @@
       "doi": "10.18653/V1/2020.COLING-MAIN.313",
       "arxivId": null,
       "pdf": "https://www.aclweb.org/anthology/2020.coling-main.313.pdf",
-      "citationCount": 296,
+      "citationCount": 297,
       "referenceCount": 127,
       "influentialCitationCount": 31,
       "source": "https://doi.org/10.18653/V1/2020.COLING-MAIN.313",
