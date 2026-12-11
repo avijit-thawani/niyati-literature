@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:52:34.108Z",
+  "updatedAt": "2026-12-11T20:59:56.625Z",
   "core": [
     {
       "id": "41c3acd6b81b746279f0dbb0f4052d8bef9f1c95",
@@ -1713,9 +1713,9 @@
       "doi": "10.18653/v1/2024.naacl-long.445",
       "arxivId": "2311.08089",
       "pdf": "https://aclanthology.org/2024.naacl-long.445.pdf",
-      "citationCount": 64,
+      "citationCount": 65,
       "referenceCount": 57,
-      "influentialCitationCount": 5,
+      "influentialCitationCount": 6,
       "source": "https://arxiv.org/abs/2311.08089",
       "addedAt": "2026-09-23",
       "score": 12.5
@@ -1753,7 +1753,7 @@
       "doi": "10.48550/arXiv.2010.05874",
       "arxivId": "2010.05874",
       "pdf": null,
-      "citationCount": 286,
+      "citationCount": 288,
       "referenceCount": 55,
       "influentialCitationCount": 35,
       "source": "https://arxiv.org/abs/2010.05874",
@@ -2072,7 +2072,7 @@
       "doi": "10.18653/v1/2022.emnlp-main.379",
       "arxivId": "2401.05792",
       "pdf": "https://aclanthology.org/2022.emnlp-main.379.pdf",
-      "citationCount": 30,
+      "citationCount": 31,
       "referenceCount": 47,
       "influentialCitationCount": 4,
       "source": "https://arxiv.org/abs/2401.05792",
@@ -2269,7 +2269,7 @@
       "doi": "10.18653/v1/2025.findings-acl.219",
       "arxivId": "2410.01171",
       "pdf": "https://aclanthology.org/2025.findings-acl.219.pdf",
-      "citationCount": 22,
+      "citationCount": 23,
       "referenceCount": 27,
       "influentialCitationCount": 0,
       "source": "https://arxiv.org/abs/2410.01171",
@@ -2464,7 +2464,7 @@
       "doi": "10.48550/arXiv.2410.12462",
       "arxivId": "2410.12462",
       "pdf": null,
-      "citationCount": 38,
+      "citationCount": 39,
       "referenceCount": 57,
       "influentialCitationCount": 7,
       "source": "https://arxiv.org/abs/2410.12462",
@@ -2588,7 +2588,7 @@
       "pdf": null,
       "citationCount": 164,
       "referenceCount": 49,
-      "influentialCitationCount": 18,
+      "influentialCitationCount": 17,
       "source": "https://arxiv.org/abs/2402.16438",
       "addedAt": "2026-09-23",
       "score": 12.5
