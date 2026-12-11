@@ -1,0 +1,11 @@
+{
+  "window": "past month",
+  "proposedAt": "2026-12-11T20:59:58.284Z",
+  "papers": [
+    {
+      "id": "d7685846631edcb72555e7687ad35a963155a146",
+      "link": "https://arxiv.org/abs/2611.27491",
+      "title": "Alignment without Transfer: Tokenization Impacts Cross-lingual Representations during Multilingual Language Model Pretraining"
+    }
+  ]
+}
