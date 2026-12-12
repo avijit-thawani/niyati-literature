@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T20:59:56.625Z",
+  "updatedAt": "2026-12-12T19:46:17.914Z",
   "core": [
     {
       "id": "41c3acd6b81b746279f0dbb0f4052d8bef9f1c95",
@@ -1121,7 +1121,7 @@
       "doi": "10.18653/v1/2021.findings-emnlp.410",
       "arxivId": null,
       "pdf": "https://aclanthology.org/2021.findings-emnlp.410.pdf",
-      "citationCount": 105,
+      "citationCount": 106,
       "referenceCount": 46,
       "influentialCitationCount": 4,
       "source": "MAD-G: Multilingual Adapter Generation for Efficient Cross-Lingual Transfer",
@@ -2113,7 +2113,7 @@
       "doi": "10.48550/arXiv.2408.10646",
       "arxivId": "2408.10646",
       "pdf": null,
-      "citationCount": 34,
+      "citationCount": 35,
       "referenceCount": 28,
       "influentialCitationCount": 2,
       "source": "https://arxiv.org/abs/2408.10646",
