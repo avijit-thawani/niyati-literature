@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T19:18:52.029Z",
+  "updatedAt": "2026-12-14T21:03:00.185Z",
   "core": [
     {
       "id": "41c3acd6b81b746279f0dbb0f4052d8bef9f1c95",
@@ -486,7 +486,7 @@
       "doi": "10.21437/Interspeech.2025-2300",
       "arxivId": "2506.00628",
       "pdf": "https://arxiv.org/pdf/2506.00628",
-      "citationCount": 5,
+      "citationCount": 6,
       "referenceCount": 27,
       "influentialCitationCount": 0,
       "source": "https://www.semanticscholar.org/paper/f91f2a1d5fde217161c9ba2c59fefe796f1fc160",
@@ -1426,7 +1426,7 @@
       "doi": "10.18653/v1/2023.emnlp-main.854",
       "arxivId": "2305.14280",
       "pdf": "https://aclanthology.org/2023.emnlp-main.854.pdf",
-      "citationCount": 29,
+      "citationCount": 30,
       "referenceCount": 45,
       "influentialCitationCount": 2,
       "source": "https://arxiv.org/abs/2305.14280",
@@ -1629,7 +1629,7 @@
       "doi": "10.48550/arXiv.2406.13229",
       "arxivId": "2406.13229",
       "pdf": null,
-      "citationCount": 57,
+      "citationCount": 58,
       "referenceCount": 40,
       "influentialCitationCount": 2,
       "source": "https://arxiv.org/abs/2406.13229",
