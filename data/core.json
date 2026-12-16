@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T21:03:00.185Z",
+  "updatedAt": "2026-12-16T00:32:20.977Z",
   "core": [
     {
       "id": "41c3acd6b81b746279f0dbb0f4052d8bef9f1c95",
@@ -103,7 +103,7 @@
         },
         {
           "name": "Cynthia Gao",
-          "hIndex": 21,
+          "hIndex": 22,
           "authorId": "2294721061"
         }
       ],
@@ -267,7 +267,7 @@
         },
         {
           "name": "Daniel Khashabi",
-          "hIndex": 14,
+          "hIndex": 15,
           "authorId": "2319593572"
         }
       ],
@@ -1216,7 +1216,7 @@
       "topAuthors": [
         {
           "name": "Martin Jaggi",
-          "hIndex": 81,
+          "hIndex": 82,
           "authorId": "2456863"
         },
         {
@@ -1516,7 +1516,7 @@
       "id": "d5c6946dbbaeebc5b45e7ecf0b117f2e02e1af4f",
       "title": "Translate-R1: Cost-Aware Translation Tool Use via Reinforcement Learning",
       "authors": [
-        "Pratik Jayarao",
+        "Pratik Sridatt Jayarao",
         "Chaitanya Dwivedi",
         "Himanshu Gupta",
         "Neeraj Varshney",
@@ -1539,7 +1539,7 @@
       ],
       "affiliations": [
         "Amazon",
-        "Arizona State University"
+        "Carnegie Mellon University"
       ],
       "year": 2026,
       "venue": "arXiv.org",
@@ -2097,7 +2097,7 @@
         },
         {
           "name": "Leshem Choshen",
-          "hIndex": 36,
+          "hIndex": 37,
           "authorId": "41019330"
         }
       ],
@@ -2290,7 +2290,7 @@
       "topAuthors": [
         {
           "name": "Lei Li",
-          "hIndex": 65,
+          "hIndex": 66,
           "authorId": "143900005"
         },
         {
@@ -2487,7 +2487,7 @@
       "topAuthors": [
         {
           "name": "Fan-Dong Meng",
-          "hIndex": 44,
+          "hIndex": 45,
           "authorId": "33427918"
         },
         {
@@ -2586,9 +2586,9 @@
       "doi": "10.48550/arXiv.2402.16438",
       "arxivId": "2402.16438",
       "pdf": null,
-      "citationCount": 164,
+      "citationCount": 165,
       "referenceCount": 49,
-      "influentialCitationCount": 17,
+      "influentialCitationCount": 18,
       "source": "https://arxiv.org/abs/2402.16438",
       "addedAt": "2026-09-23",
       "score": 12.5
@@ -3146,7 +3146,7 @@
       "title": "Code Mixologist : A Practitioner's Guide to Building Code-Mixed LLMs",
       "authors": [
         "Himanshu Gupta",
-        "Pratik Jayarao",
+        "Pratik Sridatt Jayarao",
         "Chaitanya Dwivedi",
         "Neeraj Varshney"
       ],
@@ -3157,12 +3157,14 @@
           "authorId": "66887842"
         },
         {
-          "name": "Pratik Jayarao",
+          "name": "Pratik Sridatt Jayarao",
           "hIndex": 4,
           "authorId": "52165322"
         }
       ],
-      "affiliations": [],
+      "affiliations": [
+        "Carnegie Mellon University"
+      ],
       "year": 2026,
       "venue": "arXiv.org",
       "publicationDate": "2026-01-21",
@@ -3275,7 +3277,7 @@
       "topAuthors": [
         {
           "name": "Fan-Dong Meng",
-          "hIndex": 44,
+          "hIndex": 45,
           "authorId": "33427918"
         },
         {
@@ -3293,7 +3295,7 @@
       "doi": "10.48550/arXiv.2510.07300",
       "arxivId": "2510.07300",
       "pdf": null,
-      "citationCount": 29,
+      "citationCount": 30,
       "referenceCount": 33,
       "influentialCitationCount": 2,
       "source": "https://arxiv.org/abs/2510.07300",
@@ -3324,7 +3326,7 @@
         },
         {
           "name": "Mor Geva",
-          "hIndex": 36,
+          "hIndex": 37,
           "authorId": "22245981"
         }
       ],
@@ -3407,9 +3409,9 @@
       "doi": "10.18653/V1/2020.COLING-MAIN.313",
       "arxivId": null,
       "pdf": "https://www.aclweb.org/anthology/2020.coling-main.313.pdf",
-      "citationCount": 299,
+      "citationCount": 301,
       "referenceCount": 127,
-      "influentialCitationCount": 31,
+      "influentialCitationCount": 32,
       "source": "https://doi.org/10.18653/V1/2020.COLING-MAIN.313",
       "addedAt": "2026-09-23",
       "score": 50
