@@ -1,825 +1,901 @@
 {
-  "updatedAt": "2026-12-16T00:32:20.977Z",
+  "updatedAt": "2026-12-16T15:27:42.371Z",
   "recs": [
     {
-      "id": "1ebca7dbea9d75ea4b10b97614c7e0b05beb94e7",
-      "title": "CONGRAD:Conflicting Gradient Filtering for Multilingual Preference Alignment",
+      "id": "d7685846631edcb72555e7687ad35a963155a146",
+      "title": "Alignment without Transfer: Tokenization Impacts Cross-lingual Representations during Multilingual Language Model Pretraining",
       "authors": [
-        "Jiangnan Li",
-        "Thuy-Trang Vu",
-        "Christian Herold",
-        "Amirhossein Tebbifakhr",
-        "Shahram Khadivi",
-        "G. Haffari"
+        "Jonathan von Rad",
+        "Pontus Stenetorp",
+        "Yao Lu"
       ],
       "topAuthors": [
         {
-          "name": "G. Haffari",
-          "hIndex": 49,
-          "authorId": "2561045"
-        },
-        {
-          "name": "Shahram Khadivi",
-          "hIndex": 22,
-          "authorId": "2490162"
-        }
-      ],
-      "affiliations": [
-        "eBay"
-      ],
-      "year": 2025,
-      "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
-      "publicationDate": "2025-03-31",
-      "summary": "This work proposes CONGRAD, a scalable and effective filtering method that selects high-quality preference samples with minimal gradient conflicts across languages, and leverages gradient surgery to retain samples aligned with an aggregated multilingual update direction.",
-      "url": "https://www.semanticscholar.org/paper/1ebca7dbea9d75ea4b10b97614c7e0b05beb94e7",
-      "doi": "10.48550/arXiv.2503.23777",
-      "arxivId": "2503.23777",
-      "pdf": null,
-      "citationCount": 2,
-      "referenceCount": 66,
-      "influentialCitationCount": 1,
-      "source": null,
-      "addedAt": "2026-12-16",
-      "overlap": 3,
-      "direction": "forward",
-      "score": 100,
-      "why": "cites 3 in your list",
-      "fromReferences": false,
-      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
-      "batchPrNumber": 27,
-      "batchBranch": "recs/most-connected"
-    },
-    {
-      "id": "a14f164cf55e4fc2df57dddf5c105b0fd70c45dd",
-      "title": "The Effects of Language Token Prefixing for Multilingual Machine Translation",
-      "authors": [
-        "R. Wicks",
-        "Kevin Duh"
-      ],
-      "topAuthors": [
-        {
-          "name": "Kevin Duh",
-          "hIndex": 47,
-          "authorId": "1800354"
-        },
-        {
-          "name": "R. Wicks",
-          "hIndex": 6,
-          "authorId": "123216314"
-        }
-      ],
-      "affiliations": [
-        "Johns Hopkins University"
-      ],
-      "year": 2022,
-      "venue": "AACL",
-      "publicationDate": null,
-      "summary": "A series of experiments are presented that show how the positioning and type of a target language prefix token effects translation performance, and it is found that the best language information to denote via tokens depends on the supported language set.",
-      "url": "https://www.semanticscholar.org/paper/a14f164cf55e4fc2df57dddf5c105b0fd70c45dd",
-      "doi": "10.18653/v1/2022.aacl-short.19",
-      "arxivId": null,
-      "pdf": "https://aclanthology.org/2022.aacl-short.19.pdf",
-      "citationCount": 6,
-      "referenceCount": 18,
-      "influentialCitationCount": 0,
-      "source": null,
-      "addedAt": "2026-12-16",
-      "overlap": 2,
-      "direction": "forward",
-      "score": 96.82765900175363,
-      "why": "cites 2 in your list",
-      "fromReferences": false,
-      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
-      "batchPrNumber": 27,
-      "batchBranch": "recs/most-connected"
-    },
-    {
-      "id": "7518a1d30d93b6c0893b1a4079c94493756bda50",
-      "title": "LuxInstruct: A Cross-Lingual Instruction Tuning Dataset For Luxembourgish",
-      "authors": [
-        "Fred Philippy",
-        "L. Bernardy",
-        "Siwen Guo",
-        "Jacques Klein",
-        "T. Bissyandé"
-      ],
-      "topAuthors": [
-        {
-          "name": "T. Bissyandé",
-          "hIndex": 53,
-          "authorId": "3023999"
-        },
-        {
-          "name": "Jacques Klein",
-          "hIndex": 7,
-          "authorId": "2276204890"
-        }
-      ],
-      "affiliations": [
-        "University of Luxembourg"
-      ],
-      "year": 2025,
-      "venue": "arXiv.org",
-      "publicationDate": "2025-10-08",
-      "summary": "Evidence is provided that cross-lingual instruction tuning not only improves representational alignment across languages but also the model's generative capabilities in Luxembourgish, highlighting how cross-lingual data curation can avoid the common pitfalls of machine-translated data and directly benefit low-resource language development.",
-      "url": "https://www.semanticscholar.org/paper/7518a1d30d93b6c0893b1a4079c94493756bda50",
-      "doi": "10.48550/arXiv.2510.07074",
-      "arxivId": "2510.07074",
-      "pdf": null,
-      "citationCount": 1,
-      "referenceCount": 31,
-      "influentialCitationCount": 0,
-      "source": null,
-      "addedAt": "2026-12-16",
-      "overlap": 2,
-      "direction": "forward",
-      "score": 96.79174054079921,
-      "why": "cites 2 in your list",
-      "fromReferences": false,
-      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
-      "batchPrNumber": 27,
-      "batchBranch": "recs/most-connected"
-    },
-    {
-      "id": "a7227e49728bedc38a95190da45d33221b5fbb2c",
-      "title": "X-ALMA: Plug & Play Modules and Adaptive Rejection for Quality Translation at Scale",
-      "authors": [
-        "Haoran Xu",
-        "Kenton Murray",
-        "Philipp Koehn",
-        "Hieu Hoang",
-        "Akiko Eriguchi",
-        "Huda Khayrallah"
-      ],
-      "topAuthors": [
-        {
-          "name": "Huda Khayrallah",
-          "hIndex": 17,
-          "authorId": "3115181"
-        },
-        {
-          "name": "Hieu Hoang",
-          "hIndex": 16,
-          "authorId": "143620134"
-        }
-      ],
-      "affiliations": [
-        "Johns Hopkins University"
-      ],
-      "year": 2024,
-      "venue": "International Conference on Learning Representations",
-      "publicationDate": "2024-10-04",
-      "summary": "X-ALMA is introduced, a model designed to ensure top-tier performance across 50 diverse languages, regardless of their resource levels, and surpasses state-of-the-art open-source multilingual LLMs in every single translation direction on the FLORES-200 and WMT'23 test datasets.",
-      "url": "https://www.semanticscholar.org/paper/a7227e49728bedc38a95190da45d33221b5fbb2c",
-      "doi": "10.48550/arXiv.2410.03115",
-      "arxivId": "2410.03115",
-      "pdf": null,
-      "citationCount": 57,
-      "referenceCount": 71,
-      "influentialCitationCount": 8,
-      "source": null,
-      "addedAt": "2026-12-16",
-      "overlap": 2,
-      "direction": "forward",
-      "score": 96.154514981903,
-      "why": "cites 2 in your list",
-      "fromReferences": false,
-      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
-      "batchPrNumber": 27,
-      "batchBranch": "recs/most-connected"
-    },
-    {
-      "id": "e9585794c462478ec65ea868f4a516da41681d46",
-      "title": "Learning to Translate by Translating: Stabilizing the Dual Loop via Semantic-Aware Self-Evolution",
-      "authors": [
-        "Kui Liu",
-        "Mingming Yin",
-        "Zuo-Li Tang",
-        "Zi-Hao Li",
-        "Chi-Lin Fu",
-        "Xiao-Lu Zhang",
-        "Jun Zhou",
-        "Li-Xin Zou",
-        "Chenliang Li"
-      ],
-      "topAuthors": [
-        {
-          "name": "Jun Zhou",
-          "hIndex": 14,
-          "authorId": "2151551686"
-        },
-        {
-          "name": "Li-Xin Zou",
-          "hIndex": 12,
-          "authorId": "2240533680"
-        }
-      ],
-      "affiliations": [
-        "Wuhan University",
-        "Ant Group (China)"
-      ],
-      "year": 2026,
-      "venue": "Annual Meeting of the Association for Computational Linguistics",
-      "publicationDate": null,
-      "summary": "LTT is an LLM-driven dual-learning framework that enables autonomous translation, achieving an 80.42% performance improvement over the base model and employing a robust semantic-aware reward function that balances adequacy with reconstruction fidelity, effectively mitigating the reward hacking issues inherent in traditional unsupervised MT.",
-      "url": "https://www.semanticscholar.org/paper/e9585794c462478ec65ea868f4a516da41681d46",
-      "doi": "10.18653/v1/2026.findings-acl.723",
-      "arxivId": null,
-      "pdf": "https://aclanthology.org/2026.findings-acl.723.pdf",
-      "citationCount": 0,
-      "referenceCount": 30,
-      "influentialCitationCount": 0,
-      "source": null,
-      "addedAt": "2026-12-16",
-      "overlap": 2,
-      "direction": "forward",
-      "score": 93.2032977832805,
-      "why": "cites 2 in your list",
-      "fromReferences": false,
-      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
-      "batchPrNumber": 27,
-      "batchBranch": "recs/most-connected"
-    },
-    {
-      "id": "c6ed03574029bd81fc4ce82da380cfdfbc95aa4f",
-      "title": "Explainability and Interpretability of Multilingual Large Language Models: A Survey",
-      "authors": [
-        "Lucas Resck",
-        "Isabelle Augenstein",
-        "A. Korhonen"
-      ],
-      "topAuthors": [
-        {
-          "name": "A. Korhonen",
-          "hIndex": 60,
-          "authorId": "145762466"
-        },
-        {
-          "name": "Isabelle Augenstein",
-          "hIndex": 9,
-          "authorId": "2386591303"
-        }
-      ],
-      "affiliations": [
-        "University of Cambridge"
-      ],
-      "year": 2025,
-      "venue": "Conference on Empirical Methods in Natural Language Processing",
-      "publicationDate": null,
-      "summary": "",
-      "url": "https://www.semanticscholar.org/paper/c6ed03574029bd81fc4ce82da380cfdfbc95aa4f",
-      "doi": "10.18653/v1/2025.emnlp-main.1033",
-      "arxivId": null,
-      "pdf": "https://aclanthology.org/2025.emnlp-main.1033.pdf",
-      "citationCount": 24,
-      "referenceCount": 239,
-      "influentialCitationCount": 1,
-      "source": null,
-      "addedAt": "2026-12-16",
-      "overlap": 2,
-      "direction": "forward",
-      "score": 92.98040105114771,
-      "why": "cites 2 in your list",
-      "fromReferences": false,
-      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
-      "batchPrNumber": 27,
-      "batchBranch": "recs/most-connected"
-    },
-    {
-      "id": "43dbc53b5b20535049d9bf0a6732da6cfb6536bb",
-      "title": "ÜberWeb: Insights from Multilingual Curation for a 20-Trillion-Token Dataset",
-      "authors": [
-        "A. Carranza",
-        "Kaleigh Mentzer",
-        "R. Monti",
-        "A. Fang",
-        "Alvin Deng",
-        "Amro Abbas",
-        "Anshuman Suri",
-        "Brett Larsen",
-        "Cody Blakeney",
-        "Darren Teh",
-        "David Schwab",
-        "Diego Kiner",
-        "Fan Pan",
-        "Haakon Mongstad",
-        "Hao-Li Yin",
-        "Jack Urbanek",
-        "Jason Lee",
-        "Jason Telanoff",
-        "Josh Wills",
-        "Luke Merrick",
-        "Maximilian Böther",
-        "Parth Doshi",
-        "Paul Burstein",
-        "Pratyush Maini",
-        "Rishabh Adiga",
-        "Siddharth Joshi",
-        "Spandan Das",
-        "T. Jiang",
-        "Vineeth Dorna",
-        "Zhengping Wang",
-        "Bogdan Gaza",
-        "Ari S. Morcos",
-        "Matthew L. Leavitt"
-      ],
-      "topAuthors": [
-        {
-          "name": "Ari S. Morcos",
-          "hIndex": 34,
-          "authorId": "4690624"
-        },
-        {
-          "name": "R. Monti",
-          "hIndex": 20,
-          "authorId": "2738769"
-        }
-      ],
-      "affiliations": [
-        "DatologyAI"
-      ],
-      "year": 2026,
-      "venue": "arXiv.org",
-      "publicationDate": "2026-02-16",
-      "summary": "Targeted, per-language data curation mitigates multilingual interference and enables compute-efficient multilingual scaling, and these benefits extend to frontier model scale.",
-      "url": "https://www.semanticscholar.org/paper/43dbc53b5b20535049d9bf0a6732da6cfb6536bb",
-      "doi": "10.48550/arXiv.2602.15210",
-      "arxivId": "2602.15210",
-      "pdf": null,
-      "citationCount": 3,
-      "referenceCount": 49,
-      "influentialCitationCount": 0,
-      "source": null,
-      "addedAt": "2026-12-16",
-      "overlap": 2,
-      "direction": "forward",
-      "score": 92.96526195520497,
-      "why": "cites 2 in your list",
-      "fromReferences": false,
-      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
-      "batchPrNumber": 27,
-      "batchBranch": "recs/most-connected"
-    },
-    {
-      "id": "9c2718387edbf9f12b07ad00aa3273a03b3f054f",
-      "title": "HBO: Hierarchical Balancing Optimization for Fine-Tuning Large Language Models",
-      "authors": [
-        "Wei-Xuan Wang",
-        "Ming-Hao Wu",
-        "B. Haddow",
-        "Alexandra Birch"
-      ],
-      "topAuthors": [
-        {
-          "name": "B. Haddow",
-          "hIndex": 47,
-          "authorId": "2259100"
-        },
-        {
-          "name": "Alexandra Birch",
+          "name": "Yao Lu",
           "hIndex": 11,
-          "authorId": "2261083421"
-        }
-      ],
-      "affiliations": [
-        "University of Edinburgh",
-        "Alibaba Group (China)"
-      ],
-      "year": 2025,
-      "venue": "International Conference on Learning Representations",
-      "publicationDate": "2025-05-18",
-      "summary": "HBO provides a comprehensive solution to the challenges of data imbalance and heterogeneity in LLM fine-tuning, enabling more effective training across diverse datasets.",
-      "url": "https://www.semanticscholar.org/paper/9c2718387edbf9f12b07ad00aa3273a03b3f054f",
-      "doi": "10.48550/arXiv.2505.12300",
-      "arxivId": "2505.12300",
-      "pdf": null,
-      "citationCount": 4,
-      "referenceCount": 71,
-      "influentialCitationCount": 0,
-      "source": null,
-      "addedAt": "2026-12-16",
-      "overlap": 3,
-      "direction": "forward",
-      "score": 92.8577329538352,
-      "why": "cites 3 in your list",
-      "fromReferences": false,
-      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
-      "batchPrNumber": 27,
-      "batchBranch": "recs/most-connected"
-    },
-    {
-      "id": "adf53d7b5011b3fd66cd43e7da049464f26a1c1a",
-      "title": "Lara Mini Base: Language Diversity as a Resource, Not a Trade-off",
-      "authors": [
-        "Translated",
-        "M. Adinolfi",
-        "I. Andrieu",
-        "Grazia Fiorella Anfuso",
-        "Melania Annunziata",
-        "Daniele Antonini",
-        "Marta Arena",
-        "L. Barone",
-        "Dana Barras Franco",
-        "Francesca Basiricò",
-        "Francesca Bee",
-        "Sofia Bertini",
-        "N. Bertoldi",
-        "Giorgio Biancini",
-        "A. Bigi",
-        "Giulia Boccalini",
-        "Tommaso Bonomo",
-        "Enrico Boscardi",
-        "S. Bratières",
-        "Francesco Brigante",
-        "G. Brignola",
-        "Romolo Buondestino",
-        "Brendan Byrne",
-        "Giorgia Campora",
-        "Edoardo Cappelli",
-        "Veronica Carascosi",
-        "Francesca Carducci",
-        "Cody Carlson",
-        "D. Caroselli",
-        "Ambra Cascio",
-        "Dario Cascio",
-        "Mauro Cassani",
-        "Andrea Castro",
-        "A. Cattelan",
-        "Giulia Ceccacci",
-        "Paola Cellini",
-        "Giulia Chiriatti",
-        "Federico Cialini",
-        "Valentina Ciarlariello",
-        "Daniele Cocozza",
-        "Emanuela Coghe",
-        "Kathleen Compares",
-        "Marco Comunità",
-        "D. Conti",
-        "Helen Rebecca Corfield",
-        "Michele Cortellessa",
-        "Anna Cracco",
-        "Aurora Cuppone",
-        "Arianna D'Andrea",
-        "Maurizio Davoli",
-        "Andrea De Angelis",
-        "Andrea De Blasi",
-        "Rebecca De Giorgi",
-        "Annalisa De Petra",
-        "Arianna De Pilla",
-        "J. Demiraj",
-        "Elena Deufemia",
-        "F. Di Antonio",
-        "Pierluigi Di Cianni",
-        "Vincenzo Di Cicco",
-        "Michela Di Clemente",
-        "Alan Di Francesco",
-        "Ylenia Di Gese",
-        "Federica Di Iulio",
-        "Claudia di Lorenzo",
-        "Andrea Di Paola",
-        "Giulia Di Pilla",
-        "Jessica Dickson",
-        "Francesco Elefante",
-        "Ilaria Fabrizio",
-        "A. Falappa",
-        "Viviana Fantozzi",
-        "A. Fariña",
-        "Andrea Fernandez Tostado Ro.Diego Andrea",
-        "Andrea Ferrari",
-        "S. Ferri",
-        "Simona Ferri",
-        "Fabio Fioramonti",
-        "Stefano Florio",
-        "Mariachiara Fornaro",
-        "A. Foti",
-        "Niccolò Fransoni",
-        "Alessandro Fusacchia",
-        "Emma Gamba",
-        "F. Gasperoni",
-        "Davide Gattini",
-        "Marta Giani",
-        "C. Giannetti",
-        "Valerio Giannini",
-        "Antonella Giudici",
-        "Mara Gramendola",
-        "Michele Grandinetti",
-        "Eleonora Graziani",
-        "L. Greaney",
-        "Dario Gubernari",
-        "F. Guglielmi",
-        "Jonathan Hammond",
-        "Stephen William Harris",
-        "Rowena Elizabeth Hogg",
-        "M. del Olmo",
-        "Marco Ilari",
-        "Kenneth Larry Jackson",
-        "Sagar Joshi",
-        "Bartosz Alberto Karman",
-        "Iuliia Khimenko",
-        "Valerio Lanni",
-        "Giulio Leonardi",
-        "Veronica Levco",
-        "Matteo Licci",
-        "Alessio Ligios",
-        "Noemi Lomartire",
-        "D. Lupinetti",
-        "Jennifer Mirjam Maechtlen",
-        "Chiara Maggiori",
-        "M. Malerba",
-        "F. Marconi",
-        "Domenico Marini",
-        "F. Marsili",
-        "A. Martinelli",
-        "James Mc Groary",
-        "Matteo Menicacci",
-        "Andrew S. Miller",
-        "Marco Moauro",
-        "Giuliana Molon",
-        "Ilaria Mongelluzzi",
-        "Emiliano Morghen",
-        "Giovanni Moscati",
-        "Filippo Musmeci",
-        "Flavia Napoleoni",
-        "Nicola Giuseppe Ninni",
-        "Beatrice Ottoni",
-        "Federica Pagliani",
-        "Nicola Palmiero",
-        "Daniele Palumbo",
-        "Chiara Pantani",
-        "Stefano Paolucci",
-        "Deborah Paritario",
-        "Michela Pascale",
-        "Thomas Passera",
-        "Daniele Patrioli",
-        "C. Patrizi",
-        "Silvia Patrizi",
-        "Giulia Pelos",
-        "S. G. Perone",
-        "Cristiano Perrone",
-        "Joshua Peterson",
-        "Katia Piredda",
-        "Francesca Piscitelli",
-        "A. Posca",
-        "Lorenzo Pratesi",
-        "Francesca A. Prencipe",
-        "Daniela Proietto Cuco",
-        "Mattia Pupino Marangio",
-        "Di-Sheng Qiu",
-        "Mirco Ramo",
-        "Federica Rapagnà",
-        "Waldo Luis Ribeiro",
-        "F. Ricciuti",
-        "Alessia Ridoni",
-        "Eleonora Risi Valdettaro",
-        "Jon Ritzdorf",
-        "Serena Rivera",
-        "Federico Roma",
-        "Arianna Ruggiero",
-        "Eleonora Ruggiu",
-        "Mariafrancesca Sagliocco",
-        "Vanessa Salvi",
-        "Alessio Sampieri",
-        "Elena Santanelli",
-        "R. Sastre",
-        "Luca Scofano",
-        "Alessandro Sdei",
-        "Giuseppe Sebastiani",
-        "Claudia Nicole Siegenthaler",
-        "Monica Signoretti",
-        "Nicola Sobieski",
-        "Biancamaria Soellner",
-        "Valentina Stati",
-        "Michaël A. Stevens",
-        "Arianna Stissi",
-        "Fabiana Stomaci",
-        "Leonardo Taddei",
-        "Christopher Thomas",
-        "Maurizio Tiberi",
-        "John Tinsley",
-        "Riccardo Tittarelli",
-        "Carla Tocco",
-        "M. Totaro",
-        "Barbara Veronika Totzauer",
-        "Alessio Tranzocchi",
-        "Letizia Treossi",
-        "Mara Trombetti",
-        "M. Trombetti",
-        "Andrea Valenzi",
-        "Kirti Vashee",
-        "Giulia Vestita",
-        "Teodosio Vezza",
-        "Giulia Vignola",
-        "Sara Virtuoso",
-        "Valentina Volpini",
-        "Francesca Vurro",
-        "Jolita Zaksauskaite",
-        "Giulia Zanarella",
-        "P. Zanotti",
-        "Francesca Zavettieri",
-        "Irene Zorzi"
-      ],
-      "topAuthors": [
-        {
-          "name": "N. Bertoldi",
-          "hIndex": 25,
-          "authorId": "1895952"
+          "authorId": "40282678"
         },
         {
-          "name": "A. Bigi",
-          "hIndex": 18,
-          "authorId": "34155028"
+          "name": "Pontus Stenetorp",
+          "hIndex": 6,
+          "authorId": "2362573297"
         }
       ],
       "affiliations": [
-        "Sapienza University of Rome"
+        "University College London",
+        "University College London, University of Tübingen"
       ],
       "year": 2026,
       "venue": null,
-      "publicationDate": "2026-11-12",
-      "summary": "Lara Mini base is presented, a model trained from scratch on 6T tokens in English and 44 other languages, which together cover all 24 official languages of the European Union, and it is found that the MoE architecture reduces capacity competition between languages.",
-      "url": "https://www.semanticscholar.org/paper/adf53d7b5011b3fd66cd43e7da049464f26a1c1a",
+      "publicationDate": "2026-11-20",
+      "summary": "Improved vocabulary allocation substantially raises cross-lingual representation alignment in early-to-mid layers, an effect that prior work measuring only the output layer could not observe, and increases cross-lingual parametric knowledge sharing in feed-forward neurons, supported by correlational and causal evidence.",
+      "url": "https://www.semanticscholar.org/paper/d7685846631edcb72555e7687ad35a963155a146",
       "doi": null,
-      "arxivId": "2611.16956",
+      "arxivId": "2611.27491",
       "pdf": null,
-      "citationCount": 0,
-      "referenceCount": 117,
+      "citationCount": 1,
+      "referenceCount": 46,
       "influentialCitationCount": 0,
       "source": null,
       "addedAt": "2026-12-16",
-      "overlap": 2,
+      "overlap": 4,
       "direction": "forward",
-      "score": 91.92565250212161,
-      "why": "cites 2 in your list",
+      "score": 72.10089899558945,
+      "why": "past month · cites 4 in your list",
       "fromReferences": false,
-      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
-      "batchPrNumber": 27,
-      "batchBranch": "recs/most-connected"
+      "freshWindow": "past month",
+      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/28",
+      "batchPrNumber": 28,
+      "batchBranch": "recs/past-month"
     },
     {
-      "id": "8aeb8e1c1c3444a5604cc40ca700baa39039e0b3",
-      "title": "Feeding BabyLMs Macaroni: Code-Switching Curricula Cause Cross-Lingual Convergence",
+      "id": "24005c82ef5b7300f052aedf096057a294518bf2",
+      "title": "Why Pretraining Fails to Share Cross-Lingual Knowledge",
       "authors": [
-        "Dries Rooryck",
-        "A. Cai",
-        "Yonatan Belinkov",
-        "David Alvarez-Melis",
-        "Kianté Brantley"
+        "Adam Gaber",
+        "Uriel Dolev",
+        "Elisabeth Fittschen",
+        "Bobby Cheng",
+        "Yuval Marton",
+        "Leshem Choshen"
       ],
       "topAuthors": [
         {
-          "name": "Yonatan Belinkov",
-          "hIndex": 60,
-          "authorId": "2083259"
+          "name": "Leshem Choshen",
+          "hIndex": 37,
+          "authorId": "41019330"
         },
         {
-          "name": "David Alvarez-Melis",
-          "hIndex": 23,
-          "authorId": "1390096054"
+          "name": "Yuval Marton",
+          "hIndex": 15,
+          "authorId": "3081370"
         }
       ],
       "affiliations": [
-        "Technion - Israel Institute of Technology",
-        "Harvard University"
+        "Weizmann Institute, EvalEval prev. MIT, IBM, Huji"
       ],
       "year": 2026,
-      "venue": "Proceedings of the Second BabyLM Workshop",
-      "publicationDate": "2026-09-24",
-      "summary": "It is found that training on code-switched data aligns the representations of parallel text, particularly across different scripts, and that this alignment persists through training on monolingual documents.",
-      "url": "https://www.semanticscholar.org/paper/8aeb8e1c1c3444a5604cc40ca700baa39039e0b3",
-      "doi": "10.18653/2026.babylm-main.59",
-      "arxivId": "2609.30535",
-      "pdf": "https://aclanthology.org/2026.babylm-main.59.pdf",
-      "citationCount": 3,
+      "venue": "arXiv.org",
+      "publicationDate": "2026-09-16",
+      "summary": "",
+      "url": "https://www.semanticscholar.org/paper/24005c82ef5b7300f052aedf096057a294518bf2",
+      "doi": "10.48550/arXiv.2609.19291",
+      "arxivId": "2609.19291",
+      "pdf": null,
+      "citationCount": 0,
       "referenceCount": 68,
       "influentialCitationCount": 0,
       "source": null,
       "addedAt": "2026-12-16",
-      "overlap": 2,
+      "overlap": 5,
       "direction": "forward",
-      "score": 91.92442347759562,
-      "why": "cites 2 in your list",
+      "score": 96.43129937043,
+      "why": "past year · cites 5 in your list",
       "fromReferences": false,
-      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
-      "batchPrNumber": 27,
-      "batchBranch": "recs/most-connected"
+      "freshWindow": "past year",
+      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/26",
+      "batchPrNumber": 26,
+      "batchBranch": "recs/past-year"
     },
     {
-      "id": "efddbaeb06a7de32e7443a94584be7c2b3b7a807",
-      "title": "Language Adaptation of Large Language Models: An Empirical Study on LLaMA2",
+      "id": "3ca010aaf9526d1f30ed47234079549dd63ab3c0",
+      "title": "Copy First, Translate Later: Interpreting Translation Dynamics in Multilingual Pretraining",
       "authors": [
-        "Shu-Min Wang",
-        "Yuexiang Xie",
-        "Bo-Lin Ding",
-        "Jin-Yang Gao",
-        "Yan-Yong Zhang"
+        "Felicia Körner",
+        "Maria Matveev",
+        "Florian Eichin",
+        "G. Kutyniok",
+        "Barbara Plank",
+        "Michael A. Hedderich"
       ],
       "topAuthors": [
         {
-          "name": "Jin-Yang Gao",
-          "hIndex": 13,
-          "authorId": "2237951623"
+          "name": "Michael A. Hedderich",
+          "hIndex": 20,
+          "authorId": "51133383"
         },
         {
-          "name": "Bo-Lin Ding",
-          "hIndex": 12,
-          "authorId": "2265900833"
-        }
-      ],
-      "affiliations": [],
-      "year": 2025,
-      "venue": "International Conference on Computational Linguistics",
-      "publicationDate": null,
-      "summary": "A systematic review of the language adaptation process for LLMs, including vocabulary expansion, continued pre-training, and instruction fine-tuning, which focuses on empirical studies conducted on LLaMA2 and discussions on various settings affecting the model’s capabilities are presented.",
-      "url": "https://www.semanticscholar.org/paper/efddbaeb06a7de32e7443a94584be7c2b3b7a807",
-      "doi": null,
-      "arxivId": null,
-      "pdf": null,
-      "citationCount": 14,
-      "referenceCount": 47,
-      "influentialCitationCount": 0,
-      "source": null,
-      "addedAt": "2026-12-16",
-      "overlap": 2,
-      "direction": "forward",
-      "score": 91.59533018619348,
-      "why": "cites 2 in your list",
-      "fromReferences": false,
-      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
-      "batchPrNumber": 27,
-      "batchBranch": "recs/most-connected"
-    },
-    {
-      "id": "e57c7b94e997517aad07fff04885849da42c7067",
-      "title": "FuxiTranyu: A Multilingual Large Language Model Trained with Balanced Data",
-      "authors": [
-        "Hao-Ran Sun",
-        "Ren-Ren Jin",
-        "Shao-Yang Xu",
-        "Leiyu Pan",
-        "Supryadi",
-        "Meng-Long Cui",
-        "Jiang-Cun Du",
-        "Yikun Lei",
-        "Lei Yang",
-        "Ling Shi",
-        "Jue-Si Xiao",
-        "Shao-Lin Zhu",
-        "De-Yi Xiong"
-      ],
-      "topAuthors": [
-        {
-          "name": "Ren-Ren Jin",
-          "hIndex": 14,
-          "authorId": "2184143149"
-        },
-        {
-          "name": "Shao-Lin Zhu",
-          "hIndex": 11,
-          "authorId": "2264432647"
+          "name": "Felicia Körner",
+          "hIndex": 3,
+          "authorId": "2338890847"
         }
       ],
       "affiliations": [
-        "Tianjin University"
+        "LMU Munich",
+        "Munich Center for Machine Learning"
       ],
-      "year": 2024,
-      "venue": "Conference on Empirical Methods in Natural Language Processing",
-      "publicationDate": "2024-08-12",
-      "summary": "FuxiTranyu, an open-source multilingual LLM, which is designed to satisfy the need of the research community for balanced and high-performing multilingual capabilities, is presented.",
-      "url": "https://www.semanticscholar.org/paper/e57c7b94e997517aad07fff04885849da42c7067",
-      "doi": "10.48550/arXiv.2408.06273",
-      "arxivId": "2408.06273",
+      "year": 2026,
+      "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+      "publicationDate": "2026-04-19",
+      "summary": "A fine-grained view of how cross-lingual generalization develops during multilingual pretraining is provided, using word-level translation as a testbed and introducing a novel dataset to trace how translation develops over training through behavioral analyses, model-component analysis, and parameter-based ablations.",
+      "url": "https://www.semanticscholar.org/paper/3ca010aaf9526d1f30ed47234079549dd63ab3c0",
+      "doi": "10.48550/arXiv.2604.17633",
+      "arxivId": "2604.17633",
       "pdf": null,
-      "citationCount": 19,
-      "referenceCount": 96,
+      "citationCount": 1,
+      "referenceCount": 61,
       "influentialCitationCount": 0,
       "source": null,
       "addedAt": "2026-12-16",
-      "overlap": 2,
+      "overlap": 3,
       "direction": "forward",
-      "score": 90.48190343583278,
-      "why": "cites 2 in your list",
+      "score": 94.351827456116,
+      "why": "past year · cites 3 in your list",
+      "fromReferences": false,
+      "freshWindow": "past year",
+      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/26",
+      "batchPrNumber": 26,
+      "batchBranch": "recs/past-year"
+    },
+    {
+      "id": "7e86ecf3173c384388f2887a39d635daa68fb876",
+      "title": "Latent-Space Intervention for Cross-Lingual Factual Consistency: Consistency Improvements without Accuracy Drops",
+      "authors": [
+        "Faeze Ghorbanpour",
+        "Constanza Fierro",
+        "Alexander Fraser",
+        "Anders Søgaard"
+      ],
+      "topAuthors": [
+        {
+          "name": "Anders Søgaard",
+          "hIndex": 50,
+          "authorId": "1700187"
+        },
+        {
+          "name": "Constanza Fierro",
+          "hIndex": 11,
+          "authorId": "50110151"
+        }
+      ],
+      "affiliations": [
+        "Munich Center for Machine Learning",
+        "University of Copenhagen"
+      ],
+      "year": 2026,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "publicationDate": "2026-08-28",
+      "summary": "It is found that latent intervention improves geometric alignment between languages, and that this improvement translates into consistent gains in cross-lingual consistency with English across both open-ended and multiple-choice QA formats, without degrading factual accuracy.",
+      "url": "https://www.semanticscholar.org/paper/7e86ecf3173c384388f2887a39d635daa68fb876",
+      "doi": "10.48550/arXiv.2608.28860",
+      "arxivId": "2608.28860",
+      "pdf": null,
+      "citationCount": 2,
+      "referenceCount": 40,
+      "influentialCitationCount": 1,
+      "source": null,
+      "addedAt": "2026-12-16",
+      "overlap": 4,
+      "direction": "forward",
+      "score": 80.2237968982127,
+      "why": "past year · cites 4 in your list",
+      "fromReferences": false,
+      "freshWindow": "past year",
+      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/26",
+      "batchPrNumber": 26,
+      "batchBranch": "recs/past-year"
+    },
+    {
+      "id": "4dff5c93a4cb73f619ec2472b42066ac29e28bff",
+      "title": "Cross-Lingual Representation Alignment by Token-Level Optimal Transport in a Language-Agnostic Space",
+      "authors": [
+        "Taisei Yamamoto",
+        "Ryoma Kumon",
+        "Danushka Bollegala",
+        "Hitomi Yanaka"
+      ],
+      "topAuthors": [
+        {
+          "name": "Danushka Bollegala",
+          "hIndex": 18,
+          "authorId": "2075356592"
+        },
+        {
+          "name": "Hitomi Yanaka",
+          "hIndex": 12,
+          "authorId": "3486313"
+        }
+      ],
+      "affiliations": [
+        "RIKEN",
+        "University of Liverpool"
+      ],
+      "year": 2026,
+      "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+      "publicationDate": "2026-09-06",
+      "summary": "This work proposes CAROT (Cross-Lingual Alignment of Representations in a Language-Agnostic Space via Optimal Transport), which consists of identifying language-specific representations in LLMs'internal states and aligning language-agnostic representations across languages at the token level by optimal transport, while explicitly preserving language-specific representations.",
+      "url": "https://www.semanticscholar.org/paper/4dff5c93a4cb73f619ec2472b42066ac29e28bff",
+      "doi": "10.18653/2026.emnlp-main.933",
+      "arxivId": "2609.06381",
+      "pdf": "https://aclanthology.org/2026.emnlp-main.933.pdf",
+      "citationCount": 2,
+      "referenceCount": 40,
+      "influentialCitationCount": 1,
+      "source": null,
+      "addedAt": "2026-12-16",
+      "overlap": 4,
+      "direction": "forward",
+      "score": 73.33093523549485,
+      "why": "past year · cites 4 in your list",
+      "fromReferences": false,
+      "freshWindow": "past year",
+      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/26",
+      "batchPrNumber": 26,
+      "batchBranch": "recs/past-year"
+    },
+    {
+      "id": "54ddd515eba3e085025ec613027ab8b9444bd755",
+      "title": "Locate, Steer, and Improve: A Practical Survey of Actionable Mechanistic Interpretability in Large Language Models",
+      "authors": [
+        "Heng-Yuan Zhang",
+        "Zhi-Hao Zhang",
+        "Ming-Yang Wang",
+        "Zun-Hai Su",
+        "Yiwei Wang",
+        "Qianli Wang",
+        "Shu-Zhou Yuan",
+        "Ercong Nie",
+        "Xu-Feng Duan",
+        "Fei-Jiang Han",
+        "Qi-Bo Xue",
+        "Ze-Ping Yu",
+        "Chenming Shang",
+        "Xiao Liang",
+        "Jing-Fei Xiong",
+        "Hui Shen",
+        "Chao-Fan Tao",
+        "Zheng-Wu Liu",
+        "Sen-Jie Jin",
+        "Zhi-Heng Xi",
+        "Dongdong Zhang",
+        "S. Ananiadou",
+        "Tao Gui",
+        "Ruo-Bing Xie",
+        "Hayden Kwok-Hay So",
+        "Hinrich Schutze",
+        "Xuan-Jing Huang",
+        "Qi Zhang",
+        "Ngai Wong"
+      ],
+      "topAuthors": [
+        {
+          "name": "S. Ananiadou",
+          "hIndex": 71,
+          "authorId": "1881965"
+        },
+        {
+          "name": "Tao Gui",
+          "hIndex": 49,
+          "authorId": "2067331064"
+        }
+      ],
+      "affiliations": [
+        "University of Hong Kong",
+        "Centre for Information and Language Processing, LMU Munich"
+      ],
+      "year": 2026,
+      "venue": "Computer Science Review",
+      "publicationDate": "2026-01-20",
+      "summary": "This work formally categorize Localizing and Steering methods based on specific Interpretable Objects to establish a rigorous intervention protocol and demonstrates how this framework enables tangible improvements in Alignment, Capability, and Efficiency, effectively operationalizing MI as an actionable methodology for model optimization.",
+      "url": "https://www.semanticscholar.org/paper/54ddd515eba3e085025ec613027ab8b9444bd755",
+      "doi": "10.48550/arXiv.2601.14004",
+      "arxivId": "2601.14004",
+      "pdf": null,
+      "citationCount": 34,
+      "referenceCount": 395,
+      "influentialCitationCount": 0,
+      "source": null,
+      "addedAt": "2026-12-16",
+      "overlap": 4,
+      "direction": "forward",
+      "score": 72.21036529865695,
+      "why": "past year · cites 4 in your list",
+      "fromReferences": false,
+      "freshWindow": "past year",
+      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/26",
+      "batchPrNumber": 26,
+      "batchBranch": "recs/past-year"
+    },
+    {
+      "id": "f7ea15b117e6ff090b09d528d891b4e1e1535d0f",
+      "title": "Harnessing Linguistic Dissimilarity for Language Generalization on Unseen Low-Resource Varieties",
+      "authors": [
+        "Jinju Kim",
+        "Haeji Jung",
+        "Youjeong Roh",
+        "Jong Hwan Ko",
+        "David R. Mortensen"
+      ],
+      "topAuthors": [
+        {
+          "name": "Jinju Kim",
+          "hIndex": 3,
+          "authorId": "2385407161"
+        },
+        {
+          "name": "Haeji Jung",
+          "hIndex": 3,
+          "authorId": "2271398435"
+        }
+      ],
+      "affiliations": [
+        "Carnegie Mellon University",
+        "University of British Columbia"
+      ],
+      "year": 2026,
+      "venue": "Conference on Computational Natural Language Learning",
+      "publicationDate": "2026-05-06",
+      "summary": "A two-stage Language Generalization framework that focuses on capturing variety-specific cues while also exploiting rich overlap offered by high-resource source variety and a lightweight VACAI-Bowl architecture that learns variety-specific attributes with one branch while a parallel branch captures variety-invariant attributes using adversarial training is proposed.",
+      "url": "https://www.semanticscholar.org/paper/f7ea15b117e6ff090b09d528d891b4e1e1535d0f",
+      "doi": "10.18653/v1/2026.conll-main.17",
+      "arxivId": "2605.04500",
+      "pdf": "https://aclanthology.org/2026.conll-main.17.pdf",
+      "citationCount": 0,
+      "referenceCount": 54,
+      "influentialCitationCount": 0,
+      "source": null,
+      "addedAt": "2026-12-16",
+      "overlap": 3,
+      "direction": "forward",
+      "score": 71.32495318036979,
+      "why": "past year · cites 3 in your list",
+      "fromReferences": false,
+      "freshWindow": "past year",
+      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/26",
+      "batchPrNumber": 26,
+      "batchBranch": "recs/past-year"
+    },
+    {
+      "id": "6526ad2734dc69c6f6ed2294d58635aa4bbaecd1",
+      "title": "Knowledge Localization in Mixture-of-Experts LLMs Using Cross-Lingual Inconsistency",
+      "authors": [
+        "Lucas Bandarkar",
+        "Alan Ansell",
+        "Trevor Cohn"
+      ],
+      "topAuthors": [
+        {
+          "name": "Alan Ansell",
+          "hIndex": 10,
+          "authorId": "107745709"
+        },
+        {
+          "name": "Lucas Bandarkar",
+          "hIndex": 8,
+          "authorId": "2091417351"
+        }
+      ],
+      "affiliations": [
+        "UCLA"
+      ],
+      "year": 2026,
+      "venue": "arXiv.org",
+      "publicationDate": "2026-03-17",
+      "summary": "This work proposes leveraging cross-lingual inconsistency in mixture-of-experts LLMs as a tool for interpretability in mixture-of-experts (MoE) LLMs by applying a statistical contrastive analysis to the MoE router logits to identify experts important for knowledge.",
+      "url": "https://www.semanticscholar.org/paper/6526ad2734dc69c6f6ed2294d58635aa4bbaecd1",
+      "doi": "10.48550/arXiv.2603.17102",
+      "arxivId": "2603.17102",
+      "pdf": null,
+      "citationCount": 8,
+      "referenceCount": 59,
+      "influentialCitationCount": 1,
+      "source": null,
+      "addedAt": "2026-12-16",
+      "overlap": 4,
+      "direction": "forward",
+      "score": 70.81863553461862,
+      "why": "past year · cites 4 in your list",
+      "fromReferences": false,
+      "freshWindow": "past year",
+      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/26",
+      "batchPrNumber": 26,
+      "batchBranch": "recs/past-year"
+    },
+    {
+      "id": "5b1980a27b400bdf74eb93c3cffbd9d29e739703",
+      "title": "Advancing Large Language Models for Low-Resource Languages: A Systematic Review of Pretraining, Adaptation, and Ethical Challenges",
+      "authors": [
+        "Ismail Hossain",
+        "Mridul Banik",
+        "Fahmid Al Farid",
+        "Jia Uddin",
+        "Hezerul Bin Abdul Karim"
+      ],
+      "topAuthors": [
+        {
+          "name": "Jia Uddin",
+          "hIndex": 27,
+          "authorId": "50550507"
+        },
+        {
+          "name": "Fahmid Al Farid",
+          "hIndex": 20,
+          "authorId": "2492883071"
+        }
+      ],
+      "affiliations": [
+        "Multimedia University",
+        "George Mason University"
+      ],
+      "year": 2026,
+      "venue": "Computer Modeling in Engineering &amp; Sciences",
+      "publicationDate": null,
+      "summary": "This systematic review examines recent progress in the pretraining and adaptation of LLMs for Low-Resource Languages (LRLs) and focuses on the ethics in AI practice, the development of corpora through communities, and interdisciplinary research collaboration among computational linguists, social scientists, and digital humanists.",
+      "url": "https://www.semanticscholar.org/paper/5b1980a27b400bdf74eb93c3cffbd9d29e739703",
+      "doi": "10.32604/cmes.2026.075507",
+      "arxivId": null,
+      "pdf": "https://www.techscience.com/CMES/online/detail/27532/pdf",
+      "citationCount": 16,
+      "referenceCount": 144,
+      "influentialCitationCount": 0,
+      "source": null,
+      "addedAt": "2026-12-16",
+      "overlap": 3,
+      "direction": "forward",
+      "score": 69.54247829288923,
+      "why": "past year · cites 3 in your list",
+      "fromReferences": false,
+      "freshWindow": "past year",
+      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/26",
+      "batchPrNumber": 26,
+      "batchBranch": "recs/past-year"
+    },
+    {
+      "id": "522c17e210a7c74552306ed7db070003e6a29586",
+      "title": "Enhancing Multilingual Capabilities of Large Language Models With Bidirectional Cross-Lingual Consistency Regularization",
+      "authors": [
+        "Junpeng Liu",
+        "Jiuyi Li",
+        "Bo Jin",
+        "Degen Huang",
+        "Hui Xiong"
+      ],
+      "topAuthors": [
+        {
+          "name": "Hui Xiong",
+          "hIndex": 16,
+          "authorId": "2238311361"
+        },
+        {
+          "name": "Junpeng Liu",
+          "hIndex": 5,
+          "authorId": "2108326792"
+        }
+      ],
+      "affiliations": [
+        "Dalian University of Technology"
+      ],
+      "year": 2026,
+      "venue": "IEEE Transactions on Audio, Speech, and Language Processing",
+      "publicationDate": null,
+      "summary": "",
+      "url": "https://www.semanticscholar.org/paper/522c17e210a7c74552306ed7db070003e6a29586",
+      "doi": "10.1109/TASLPRO.2026.3687034",
+      "arxivId": null,
+      "pdf": null,
+      "citationCount": 0,
+      "referenceCount": 59,
+      "influentialCitationCount": 0,
+      "source": null,
+      "addedAt": "2026-12-16",
+      "overlap": 4,
+      "direction": "forward",
+      "score": 68.09666313066207,
+      "why": "past year · cites 4 in your list",
+      "fromReferences": false,
+      "freshWindow": "past year",
+      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/26",
+      "batchPrNumber": 26,
+      "batchBranch": "recs/past-year"
+    },
+    {
+      "id": "8820a2141c06ded9c2de85df323d4ad8679ccfb1",
+      "title": "Target-Language Generation in Multilingual Models: Activation Steering and Optimal Control",
+      "authors": [
+        "James A. Michaelov",
+        "C. A. Alonso",
+        "Tyler A. Chang",
+        "R. Levy"
+      ],
+      "topAuthors": [
+        {
+          "name": "James A. Michaelov",
+          "hIndex": 13,
+          "authorId": "118683123"
+        },
+        {
+          "name": "Tyler A. Chang",
+          "hIndex": 13,
+          "authorId": "2087001989"
+        }
+      ],
+      "affiliations": [
+        "MIT",
+        "UC San Diego"
+      ],
+      "year": 2026,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "publicationDate": "2026-09-15",
+      "summary": "An optimal control method for target-language text generation as well as a framework for evaluating the quality of generated text in terms of language adherence, linguistic coherence, and semantic coherence are developed.",
+      "url": "https://www.semanticscholar.org/paper/8820a2141c06ded9c2de85df323d4ad8679ccfb1",
+      "doi": "10.18653/2026.emnlp-main.551",
+      "arxivId": "2609.16967",
+      "pdf": "https://aclanthology.org/2026.emnlp-main.551.pdf",
+      "citationCount": 1,
+      "referenceCount": 60,
+      "influentialCitationCount": 0,
+      "source": null,
+      "addedAt": "2026-12-16",
+      "overlap": 4,
+      "direction": "forward",
+      "score": 66.56597507509639,
+      "why": "past year · cites 4 in your list",
+      "fromReferences": false,
+      "freshWindow": "past year",
+      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/26",
+      "batchPrNumber": 26,
+      "batchBranch": "recs/past-year"
+    },
+    {
+      "id": "6fec3e579c7cd4f13bdabbee2b6ac2e8ff5941c6",
+      "title": "Unsupervised Cross-lingual Representation Learning at Scale",
+      "authors": [
+        "Alexis Conneau",
+        "Kartikay Khandelwal",
+        "Naman Goyal",
+        "Vishrav Chaudhary",
+        "Guillaume Wenzek",
+        "Francisco (Paco) Guzmán",
+        "E. Grave",
+        "Myle Ott",
+        "Luke Zettlemoyer",
+        "Veselin Stoyanov"
+      ],
+      "topAuthors": [
+        {
+          "name": "Luke Zettlemoyer",
+          "hIndex": 122,
+          "authorId": "1982950"
+        },
+        {
+          "name": "E. Grave",
+          "hIndex": 48,
+          "authorId": "3024698"
+        }
+      ],
+      "affiliations": [
+        "University of Washington",
+        "Facebook AI Research"
+      ],
+      "year": 2019,
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "publicationDate": "2019-11-05",
+      "summary": "It is shown that pretraining multilingual language models at scale leads to significant performance gains for a wide range of cross-lingual transfer tasks, and the possibility of multilingual modeling without sacrificing per-language performance is shown for the first time.",
+      "url": "https://www.semanticscholar.org/paper/6fec3e579c7cd4f13bdabbee2b6ac2e8ff5941c6",
+      "doi": "10.48550/arXiv.1911.02116",
+      "arxivId": "1911.02116",
+      "pdf": "https://www.aclweb.org/anthology/2020.acl-main.747.pdf",
+      "citationCount": 10182,
+      "referenceCount": 42,
+      "influentialCitationCount": 1946,
+      "source": null,
+      "addedAt": "2026-12-16",
+      "overlap": 27,
+      "direction": "backward",
+      "score": 100,
+      "why": "cited by 27 in your list",
       "fromReferences": false,
       "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
       "batchPrNumber": 27,
       "batchBranch": "recs/most-connected"
     },
     {
-      "id": "1ed2ccb158e7dcf8ce46746f09aae48a238848b6",
-      "title": "Text Generation in Low-Resource Languages Using Human-Curated Vocabularies",
+      "id": "74b4ea9766928fcc4de6d624f55eac4a2535011d",
+      "title": "Separating Tongue from Thought: Activation Patching Reveals Language-Agnostic Concept Representations in Transformers",
       "authors": [
-        "Michael Christlambert Sinanta",
-        "Muhammad Dehan Al Kautsar",
-        "Amanda Nurul Izzah",
-        "Thanh-Nhi Nguyen",
-        "Chau Phuong Mai Phan",
-        "Zheng Lim",
-        "Fajri Koto"
+        "Clément Dumas",
+        "C. Wendler",
+        "Veniamin Veselovsky",
+        "Giovanni Monea",
+        "Robert West"
       ],
       "topAuthors": [
         {
-          "name": "Fajri Koto",
+          "name": "Veniamin Veselovsky",
+          "hIndex": 12,
+          "authorId": "93258626"
+        },
+        {
+          "name": "C. Wendler",
+          "hIndex": 9,
+          "authorId": "2328311036"
+        }
+      ],
+      "affiliations": [
+        "Cornell University"
+      ],
+      "year": 2024,
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "publicationDate": "2024-11-13",
+      "summary": "This paper analyzes latent representations during a word-translation task in transformer-based LLMs and shows that patching with the mean representation of a concept across different languages does not affect the models'ability to translate it, but instead improves it.",
+      "url": "https://www.semanticscholar.org/paper/74b4ea9766928fcc4de6d624f55eac4a2535011d",
+      "doi": "10.48550/arXiv.2411.08745",
+      "arxivId": "2411.08745",
+      "pdf": null,
+      "citationCount": 85,
+      "referenceCount": 46,
+      "influentialCitationCount": 5,
+      "source": null,
+      "addedAt": "2026-12-16",
+      "overlap": 5,
+      "direction": "forward",
+      "score": 79.03728952265278,
+      "why": "cites 5 in your list",
+      "fromReferences": false,
+      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
+      "batchPrNumber": 27,
+      "batchBranch": "recs/most-connected"
+    },
+    {
+      "id": "b38f097a671a498cdf5ced20e2ae7dfbcf584a09",
+      "title": "Rethinking Cross-lingual Gaps from a Statistical Viewpoint",
+      "authors": [
+        "Vihari Piratla",
+        "Purvam Jain",
+        "Darshan Singh",
+        "Trevor Cohn",
+        "P. Jyothi",
+        "Partha P. Talukdar"
+      ],
+      "topAuthors": [
+        {
+          "name": "P. Jyothi",
+          "hIndex": 22,
+          "authorId": "144859542"
+        },
+        {
+          "name": "Vihari Piratla",
           "hIndex": 10,
-          "authorId": "2346108543"
+          "authorId": "2748067"
+        }
+      ],
+      "affiliations": [
+        "Google DeepMind (United Kingdom)",
+        "Google (United States)"
+      ],
+      "year": 2025,
+      "venue": null,
+      "publicationDate": "2025-10-17",
+      "summary": "This work formalizes the cross-lingual gap in terms of biased and unbiased errors, and empirically validate the hypothesis that the variance of responses in the target language is a key cause of this gap through multiple inference-time interventions that control variance and reduce the cross-lingual gap.",
+      "url": "https://www.semanticscholar.org/paper/b38f097a671a498cdf5ced20e2ae7dfbcf584a09",
+      "doi": null,
+      "arxivId": "2510.15551",
+      "pdf": null,
+      "citationCount": 6,
+      "referenceCount": 43,
+      "influentialCitationCount": 1,
+      "source": null,
+      "addedAt": "2026-12-16",
+      "overlap": 4,
+      "direction": "forward",
+      "score": 78.10298665479469,
+      "why": "cites 4 in your list",
+      "fromReferences": false,
+      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
+      "batchPrNumber": 27,
+      "batchBranch": "recs/most-connected"
+    },
+    {
+      "id": "3eadeada86853ee6b04847064318032f555e17c9",
+      "title": "A survey of multilingual large language models",
+      "authors": [
+        "Li-Bo Qin",
+        "Qiguang Chen",
+        "Yu-Hang Zhou",
+        "Zhi Chen",
+        "Ying-Hui Li",
+        "Lizi Liao",
+        "Min Li",
+        "W. Che",
+        "Philip S. Yu"
+      ],
+      "topAuthors": [
+        {
+          "name": "W. Che",
+          "hIndex": 64,
+          "authorId": "2256319"
+        },
+        {
+          "name": "Li-Bo Qin",
+          "hIndex": 28,
+          "authorId": "49169076"
+        }
+      ],
+      "affiliations": [
+        "SCIR"
+      ],
+      "year": 2025,
+      "venue": "Patterns",
+      "publicationDate": "2025-01-01",
+      "summary": "A unified and thorough review of the field, highlighting recent progress and emerging trends in MLLM research, and provides a unified framework to summarize the current progress in MLLMs.",
+      "url": "https://www.semanticscholar.org/paper/3eadeada86853ee6b04847064318032f555e17c9",
+      "doi": "10.1016/j.patter.2024.101118",
+      "arxivId": null,
+      "pdf": "https://doi.org/10.1016/j.patter.2024.101118",
+      "citationCount": 170,
+      "referenceCount": 462,
+      "influentialCitationCount": 9,
+      "source": null,
+      "addedAt": "2026-12-16",
+      "overlap": 5,
+      "direction": "forward",
+      "score": 73.4876712186294,
+      "why": "cites 5 in your list",
+      "fromReferences": false,
+      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
+      "batchPrNumber": 27,
+      "batchBranch": "recs/most-connected"
+    },
+    {
+      "id": "e19b54ad4c1c8af045069e9cac350ffc2ce60e1a",
+      "title": "No Language Left Behind: Scaling Human-Centered Machine Translation",
+      "authors": [
+        "M. Costa-jussà",
+        "James Cross",
+        "Onur Çelebi",
+        "Maha Elbayad",
+        "K. Heafield",
+        "Kevin Heffernan",
+        "Elahe Kalbassi",
+        "Janice Lam",
+        "Daniel Licht",
+        "Jean Maillard",
+        "Anna Sun",
+        "Skyler Wang",
+        "Guillaume Wenzek",
+        "Al Youngblood",
+        "Bapi Akula",
+        "L. Barrault",
+        "Gabriel Mejia Gonzalez",
+        "Prangthip Hansanti",
+        "John Hoffman",
+        "Semarley Jarrett",
+        "Kaushik Ram Sadagopan",
+        "D. Rowe",
+        "S. Spruit",
+        "C. Tran",
+        "Pierre Yves Andrews",
+        "Necip Fazil Ayan",
+        "Shruti Bhosale",
+        "Sergey Edunov",
+        "Angela Fan",
+        "Cynthia Gao",
+        "Vedanuj Goswami",
+        "Francisco (Paco) Guzmán",
+        "Philipp Koehn",
+        "Alexandre Mourachko",
+        "C. Ropers",
+        "Safiyyah Saleem",
+        "Holger Schwenk",
+        "Jeff Wang"
+      ],
+      "topAuthors": [
+        {
+          "name": "Philipp Koehn",
+          "hIndex": 66,
+          "authorId": "1755162"
+        },
+        {
+          "name": "Holger Schwenk",
+          "hIndex": 49,
+          "authorId": "144518416"
+        }
+      ],
+      "affiliations": [
+        "Johns Hopkins University",
+        "Handshake AI"
+      ],
+      "year": 2022,
+      "venue": "arXiv.org",
+      "publicationDate": "2022-07-11",
+      "summary": "A conditional compute model based on Sparsely Gated Mixture of Experts that is trained on data obtained with novel and effective data mining techniques tailored for low-resource languages is developed, laying important groundwork towards realizing a universal translation system.",
+      "url": "https://www.semanticscholar.org/paper/e19b54ad4c1c8af045069e9cac350ffc2ce60e1a",
+      "doi": "10.48550/arXiv.2207.04672",
+      "arxivId": "2207.04672",
+      "pdf": "http://arxiv.org/pdf/2207.04672",
+      "citationCount": 2278,
+      "referenceCount": 0,
+      "influentialCitationCount": 199,
+      "source": null,
+      "addedAt": "2026-12-16",
+      "overlap": 15,
+      "direction": "backward",
+      "score": 71.44503672482672,
+      "why": "cited by 15 in your list",
+      "fromReferences": false,
+      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
+      "batchPrNumber": 27,
+      "batchBranch": "recs/most-connected"
+    },
+    {
+      "id": "2a210427db10cef16217510f26c1e4e2d5c7f098",
+      "title": "Can you map it to English? The Role of Cross-Lingual Alignment in the Multilingual Performance of LLMs",
+      "authors": [
+        "Kartik Ravisankar",
+        "HyoJung Han",
+        "Sarah Wiegreffe",
+        "Marine Carpuat"
+      ],
+      "topAuthors": [
+        {
+          "name": "Marine Carpuat",
+          "hIndex": 38,
+          "authorId": "2954727"
+        },
+        {
+          "name": "Sarah Wiegreffe",
+          "hIndex": 12,
+          "authorId": "35823986"
+        }
+      ],
+      "affiliations": [
+        "University of Maryland"
+      ],
+      "year": 2025,
+      "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+      "publicationDate": "2025-04-13",
+      "summary": "It is shown that incorrect predictions in languages other than English can be fixed by patching their parallel English activations in the middle layers, thereby demonstrating the causal role of representation (mis)alignment in cross-lingual correctness.",
+      "url": "https://www.semanticscholar.org/paper/2a210427db10cef16217510f26c1e4e2d5c7f098",
+      "doi": "10.18653/v1/2026.eacl-long.225",
+      "arxivId": "2504.09378",
+      "pdf": "https://aclanthology.org/2026.eacl-long.225.pdf",
+      "citationCount": 17,
+      "referenceCount": 38,
+      "influentialCitationCount": 0,
+      "source": null,
+      "addedAt": "2026-12-16",
+      "overlap": 4,
+      "direction": "forward",
+      "score": 68.81988234117748,
+      "why": "cites 4 in your list",
+      "fromReferences": false,
+      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
+      "batchPrNumber": 27,
+      "batchBranch": "recs/most-connected"
+    },
+    {
+      "id": "f1287b098ae99b57d86cccd2e3b9109d82256933",
+      "title": "Language-Specific Latent Process Hinders Cross-Lingual Performance",
+      "authors": [
+        "Zheng Lim",
+        "Alham Fikri Aji",
+        "Trevor Cohn"
+      ],
+      "topAuthors": [
+        {
+          "name": "Alham Fikri Aji",
+          "hIndex": 40,
+          "authorId": "8129718"
         },
         {
           "name": "Zheng Lim",
@@ -828,650 +904,353 @@
         }
       ],
       "affiliations": [
-        "Mohamed bin Zayed University of Artificial Intelligence",
-        "University of Amsterdam"
+        "MBZUAI"
       ],
-      "year": 2026,
+      "year": 2025,
       "venue": "arXiv.org",
-      "publicationDate": "2026-10-27",
-      "summary": "The results show that reasoning-enabled LLMs can generate fluent text even in extremely low-resource languages, with particularly strong results at the sentence level and promising performance at the paragraph level, highlighting a practical pathway for bootstrapping synthetic data in low-resource languages.",
-      "url": "https://www.semanticscholar.org/paper/1ed2ccb158e7dcf8ce46746f09aae48a238848b6",
-      "doi": "10.48550/arXiv.2610.37105",
-      "arxivId": "2610.37105",
+      "publicationDate": "2025-05-19",
+      "summary": "It is demonstrated that knowledge sharing in small models can be facilitated by steering their latent processing towards the shared semantic space, which improves the models'multilingual reasoning performance, as a result of more knowledge transfer from, and better output consistency with English.",
+      "url": "https://www.semanticscholar.org/paper/f1287b098ae99b57d86cccd2e3b9109d82256933",
+      "doi": "10.48550/arXiv.2505.13141",
+      "arxivId": "2505.13141",
       "pdf": null,
-      "citationCount": 0,
-      "referenceCount": 26,
-      "influentialCitationCount": 0,
+      "citationCount": 23,
+      "referenceCount": 53,
+      "influentialCitationCount": 2,
       "source": null,
       "addedAt": "2026-12-16",
-      "overlap": 2,
+      "overlap": 4,
       "direction": "forward",
-      "score": 90.43702435596984,
-      "why": "cites 2 in your list",
+      "score": 68.61749535909811,
+      "why": "cites 4 in your list",
       "fromReferences": false,
       "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
       "batchPrNumber": 27,
       "batchBranch": "recs/most-connected"
     },
     {
-      "id": "6ac793cfdc42a9cc73e2e537b882b49623ac0035",
-      "title": "Cross-lingual Transfer Dynamics in BLOOMZ: Insights into Multilingual Generalization",
+      "id": "8bc5c14d7943d547fd102386fa5822552a1cbe39",
+      "title": "CoCo-CoLa: Evaluating and Improving Language Adherence in Multilingual LLMs",
       "authors": [
-        "S. Samantaray",
-        "P. Jyothi",
-        "Gemma Team",
-        "Thomas Mesnard",
-        "Cassidy Hardin",
-        "Robert Dadashi",
-        "Surya Bhupatiraju",
-        "Shreya Pathak",
-        "L. Sifre",
-        "Mihir Morgane Rivière",
-        "Sanjay Kale",
-        "Juliette Love",
-        "Pouya D. Tafti",
-        "Léonard Hussenot",
-        "J. Tiedemann",
-        "M. Aulamo",
-        "Daria Bakshandaeva",
-        "Michele Boggia",
-        "Stig-Arne Grönroos",
-        "T. Nieminen",
-        "Alessandro Raganato",
-        "Yves Scherrer",
-        "Raúl Vázquez",
-        "Virpioja. 2023. Democratizing",
-        "Hugo Touvron",
-        "Thibaut Lavril",
-        "Gautier Izacard",
-        "Xavier Martinet",
-        "Marie-Anne Lachaux",
-        "Timothée Lacroix",
-        "Baptiste Rozière",
-        "Naman Goyal",
-        "Eric Hambro",
-        "Faisal",
-        "A. Ustun",
-        "Viraat Aryabumi",
-        "Yong-Qiang Zheng",
-        "Wei-Yin Ko",
-        "Daniel D'Souza",
-        "Gbemileke Onilude",
-        "Neel Bhandari",
-        "Shivalika Singh",
-        "Hui-Lee Ooi",
-        "Amr Kayid",
-        "Freddie Vargus",
-        "P. Blunsom",
-        "Shayne Longpre",
-        "Niklas Muennighoff",
-        "Marzieh Fadaee",
-        "Julia Kreutzer",
-        "Sara Hooker",
-        "Aya"
+        "Elnaz Rahmati",
+        "Alireza S. Ziabari",
+        "Morteza Dehghani"
       ],
       "topAuthors": [
         {
-          "name": "P. Blunsom",
-          "hIndex": 64,
-          "authorId": "1685771"
+          "name": "Alireza S. Ziabari",
+          "hIndex": 6,
+          "authorId": "2181122081"
         },
         {
-          "name": "J. Tiedemann",
-          "hIndex": 56,
-          "authorId": "143675545"
+          "name": "Morteza Dehghani",
+          "hIndex": 6,
+          "authorId": "2294359048"
         }
       ],
       "affiliations": [
-        "Cohere Labs, University of Amsterdam, Zeta Alpha Vector",
-        "University of Helsinki"
+        "University of Southern California"
       ],
-      "year": null,
-      "venue": null,
-      "publicationDate": null,
-      "summary": "",
-      "url": "https://www.semanticscholar.org/paper/6ac793cfdc42a9cc73e2e537b882b49623ac0035",
-      "doi": null,
-      "arxivId": null,
-      "pdf": null,
-      "citationCount": 0,
-      "referenceCount": 30,
-      "influentialCitationCount": 0,
-      "source": null,
-      "addedAt": "2026-12-16",
-      "overlap": 2,
-      "direction": "forward",
-      "score": 89.85236436709667,
-      "why": "cites 2 in your list",
-      "fromReferences": false,
-      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
-      "batchPrNumber": 27,
-      "batchBranch": "recs/most-connected"
-    },
-    {
-      "id": "0c98c94659a41c795981dce510edbca9c0350b74",
-      "title": "ShifCon: Enhancing Non-Dominant Language Capabilities with a Shift-based Contrastive Framework",
-      "authors": [
-        "Heng-Yuan Zhang",
-        "Chenming Shang",
-        "Sizhe Wang",
-        "Dong-Dong Zhang",
-        "Feng Yao",
-        "Renliang Sun",
-        "Yi-Yao Yu",
-        "Yu-Jiu Yang",
-        "F. Wei"
-      ],
-      "topAuthors": [
-        {
-          "name": "Yu-Jiu Yang",
-          "hIndex": 34,
-          "authorId": "2283881403"
-        },
-        {
-          "name": "Chenming Shang",
-          "hIndex": 11,
-          "authorId": "1667793832"
-        }
-      ],
-      "affiliations": [
-        "Tsinghua University",
-        "Microsoft (United States)"
-      ],
-      "year": 2024,
-      "venue": "arXiv.org",
-      "publicationDate": null,
-      "summary": "The proposed ShifCon framework shifts the representations of non-dominant languages into the dominant language subspace, allowing them to access relatively rich information encoded in the model parameters, and employs multilingual contrastive learning to further enhance the alignment of representations within this area.",
-      "url": "https://www.semanticscholar.org/paper/0c98c94659a41c795981dce510edbca9c0350b74",
-      "doi": "10.48550/arXiv.2410.19453",
-      "arxivId": null,
-      "pdf": null,
-      "citationCount": 8,
-      "referenceCount": 51,
-      "influentialCitationCount": 0,
-      "source": null,
-      "addedAt": "2026-12-16",
-      "overlap": 2,
-      "direction": "forward",
-      "score": 89.71312304887735,
-      "why": "cites 2 in your list",
-      "fromReferences": false,
-      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
-      "batchPrNumber": 27,
-      "batchBranch": "recs/most-connected"
-    },
-    {
-      "id": "8684205933aa68371d7f387874be2e3f9d6a6c94",
-      "title": "Exploring Geometric Representational Disparities between Multilingual and Bilingual Translation Models",
-      "authors": [
-        "Neha Verma",
-        "Kenton Murray",
-        "Kevin Duh"
-      ],
-      "topAuthors": [
-        {
-          "name": "Kevin Duh",
-          "hIndex": 47,
-          "authorId": "1800354"
-        },
-        {
-          "name": "Kenton Murray",
-          "hIndex": 14,
-          "authorId": "38730896"
-        }
-      ],
-      "affiliations": [
-        "University of Notre Dame"
-      ],
-      "year": 2023,
-      "venue": "International Conference on Language Resources and Evaluation",
-      "publicationDate": "2023-05-23",
-      "summary": "It is found that for a given language pair, its multilingual model decoder representations are consistently less isotropic and occupy fewer dimensions than comparable bilingual model decoder representations.",
-      "url": "https://www.semanticscholar.org/paper/8684205933aa68371d7f387874be2e3f9d6a6c94",
-      "doi": "10.63317/38uozh3tguhs",
-      "arxivId": "2305.14230",
-      "pdf": "http://www.lrec-conf.org/proceedings/lrec-coling-2024/pdf/2024.main-1.604.pdf",
-      "citationCount": 1,
+      "year": 2025,
+      "venue": "Proceedings of the 5th Workshop on Multilingual Representation Learning (MRL 2025)",
+      "publicationDate": "2025-02-18",
+      "summary": "This work proposes a partial training strategy that selectively fine-tunes key layers, improving language adherence while significantly reducing computational cost, and introduces CoCo-CoLa (Correct Concept - Correct Language), a novel metric to evaluate language adherence in multilingual LLMs.",
+      "url": "https://www.semanticscholar.org/paper/8bc5c14d7943d547fd102386fa5822552a1cbe39",
+      "doi": "10.18653/v1/2025.mrl-main.5",
+      "arxivId": "2502.12476",
+      "pdf": "https://aclanthology.org/2025.mrl-main.5.pdf",
+      "citationCount": 6,
       "referenceCount": 50,
       "influentialCitationCount": 0,
       "source": null,
       "addedAt": "2026-12-16",
-      "overlap": 2,
+      "overlap": 4,
       "direction": "forward",
-      "score": 89.41399658542326,
-      "why": "cites 2 in your list",
+      "score": 67.770133376027,
+      "why": "cites 4 in your list",
       "fromReferences": false,
       "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
       "batchPrNumber": 27,
       "batchBranch": "recs/most-connected"
     },
     {
-      "id": "23f4b6432b74e5db05da04e354341807f5044f7e",
-      "title": "Language Modelling with Pixels",
+      "id": "cf992ff835eac58ce542e4400ca3498e8bad876a",
+      "title": "On the Limitations of Language-targeted Pruning: Investigating the Calibration Language Impact in Multilingual LLM Pruning",
       "authors": [
-        "Phillip Rust",
-        "Jonas F. Lotz",
-        "Emanuele Bugliarello",
-        "Elizabeth Salesky",
-        "Miryam de Lhoneux",
-        "Desmond Elliott"
+        "Simon Kurz",
+        "Jian-Jia Chen",
+        "Lucie Flek",
+        "Zhi-Xue Zhao"
       ],
       "topAuthors": [
         {
-          "name": "Desmond Elliott",
-          "hIndex": 31,
-          "authorId": "50369944"
+          "name": "Lucie Flek",
+          "hIndex": 15,
+          "authorId": "2125481734"
         },
         {
-          "name": "Elizabeth Salesky",
-          "hIndex": 27,
-          "authorId": "3448427"
+          "name": "Zhi-Xue Zhao",
+          "hIndex": 6,
+          "authorId": "2300129468"
         }
       ],
       "affiliations": [
-        "University of Copenhagen",
-        "KU Leuven"
+        "TU Dortmund University",
+        "University of Bonn"
       ],
-      "year": 2022,
-      "venue": "International Conference on Learning Representations",
-      "publicationDate": "2022-07-14",
-      "summary": "PIXEL is a pretrained language model that renders text as images, making it possible to transfer representations across languages based on orthographic similarity or the co-activation of pixels, and is more robust than BERT to orthographic attacks and linguistic code-switching, further confirming the benefits of modelling language with pixels.",
-      "url": "https://www.semanticscholar.org/paper/23f4b6432b74e5db05da04e354341807f5044f7e",
-      "doi": null,
-      "arxivId": "2207.06991",
-      "pdf": null,
-      "citationCount": 85,
-      "referenceCount": 145,
-      "influentialCitationCount": 9,
-      "source": null,
-      "addedAt": "2026-12-16",
-      "overlap": 2,
-      "direction": "forward",
-      "score": 88.85840446432576,
-      "why": "cites 2 in your list",
-      "fromReferences": false,
-      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
-      "batchPrNumber": 27,
-      "batchBranch": "recs/most-connected"
-    },
-    {
-      "id": "c71c13a04ec266e3e5125bdb0719a607e6d7683e",
-      "title": "From Unverifiable Domain Text to Cross-Lingual RLVR via Code-Switched Task Synthesis",
-      "authors": [
-        "Cheonbok Park",
-        "Jihwan Kim",
-        "Shinyoung Joo",
-        "Joosung Lee",
-        "Hwiyeol Jo",
-        "Jeonghoon Kim",
-        "J. Choo"
-      ],
-      "topAuthors": [
-        {
-          "name": "J. Choo",
-          "hIndex": 50,
-          "authorId": "1795455"
-        },
-        {
-          "name": "Cheonbok Park",
-          "hIndex": 7,
-          "authorId": "2284731913"
-        }
-      ],
-      "affiliations": [
-        "NAVER Search"
-      ],
-      "year": 2026,
-      "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
-      "publicationDate": "2026-10-18",
-      "summary": "This work introduces code-switched task synthesis for cross-lingual RLVR, a data-centric approach that derives target-language and code-switched RLVR task variants from otherwise unverifiable English domain text.",
-      "url": "https://www.semanticscholar.org/paper/c71c13a04ec266e3e5125bdb0719a607e6d7683e",
-      "doi": "10.18653/2026.emnlp-main.1375",
-      "arxivId": "2610.25399",
-      "pdf": "https://aclanthology.org/2026.emnlp-main.1375.pdf",
-      "citationCount": 0,
+      "year": 2024,
+      "venue": "Transactions of the Association for Computational Linguistics",
+      "publicationDate": "2024-08-26",
+      "summary": "The first comprehensive empirical study comparing different calibration languages for pruning multilingual models across diverse languages, tasks, models, and SotA pruning techniques reveals that while calibration on the target language effectively retains perplexity and yields high signal-to-noise ratios, it does not consistently improve downstream task performance.",
+      "url": "https://www.semanticscholar.org/paper/cf992ff835eac58ce542e4400ca3498e8bad876a",
+      "doi": "10.1162/tacl.a.599",
+      "arxivId": "2408.14398",
+      "pdf": "https://direct.mit.edu/tacl/article-pdf/doi/10.1162/TACL.a.599/2577928/tacl.a.599.pdf",
+      "citationCount": 11,
       "referenceCount": 75,
       "influentialCitationCount": 0,
       "source": null,
       "addedAt": "2026-12-16",
-      "overlap": 2,
+      "overlap": 4,
       "direction": "forward",
-      "score": 88.73282675053534,
-      "why": "cites 2 in your list",
+      "score": 65.30426187957788,
+      "why": "cites 4 in your list",
       "fromReferences": false,
       "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
       "batchPrNumber": 27,
       "batchBranch": "recs/most-connected"
     },
     {
-      "id": "54bbb5c452ea5a41573fbf1d0f9e440476773553",
-      "title": "Artificial Intelligence for Natural Language Processing of Low-Resource Indigenous Languages in the Americas: A Systematic Review of Methods, Applications, and Effectiveness",
+      "id": "d6811623ec8a359768359c6cefd6b33cd8c1841b",
+      "title": "Language Surgery in Multilingual Large Language Models",
       "authors": [
-        "J. Cruz",
-        "Vilma Sarmiento",
-        "Helarf Calsina",
-        "V. Yana-Mamani",
-        "F. Pineda",
-        "Christian Romero",
-        "Saul Huaquipaco",
-        "Luis Baca",
-        "W. Mamani"
+        "J. Lopo",
+        "Muhammad Ravi Shulthan Habibi",
+        "Tack Hwa Wong",
+        "Muhammad Ilham Ghozali",
+        "Fajri Koto",
+        "Genta Indra Winata",
+        "Peerat Limkonchotiwat",
+        "Alham Fikri Aji",
+        "Samuel Cahyawijaya"
       ],
       "topAuthors": [
         {
-          "name": "V. Yana-Mamani",
-          "hIndex": 5,
-          "authorId": "2390239725"
+          "name": "Genta Indra Winata",
+          "hIndex": 46,
+          "authorId": "9162688"
         },
         {
-          "name": "F. Pineda",
-          "hIndex": 4,
-          "authorId": "2073865934"
+          "name": "Alham Fikri Aji",
+          "hIndex": 40,
+          "authorId": "8129718"
         }
       ],
       "affiliations": [
-        "Universidad Nacional del Altiplano",
-        "Universidad Nacional de Juliaca"
+        "Capital One AI Foundations",
+        "MBZUAI"
       ],
-      "year": 2026,
-      "venue": "Machine Learning and Knowledge Extraction",
-      "publicationDate": "2026-10-20",
-      "summary": "The evidence reveals a developing but structurally uneven and methodologically heterogeneous field of AI-based NLP research on low-resource Indigenous languages published within the 2022–2026 review window, where Quechua and Guarani were the most represented languages.",
-      "url": "https://www.semanticscholar.org/paper/54bbb5c452ea5a41573fbf1d0f9e440476773553",
-      "doi": "10.3390/make8100341",
-      "arxivId": null,
-      "pdf": "https://doi.org/10.3390/make8100341",
-      "citationCount": 1,
-      "referenceCount": 294,
-      "influentialCitationCount": 0,
-      "source": null,
-      "addedAt": "2026-12-16",
-      "overlap": 2,
-      "direction": "forward",
-      "score": 88.0103119461679,
-      "why": "cites 2 in your list",
-      "fromReferences": false,
-      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
-      "batchPrNumber": 27,
-      "batchBranch": "recs/most-connected"
-    },
-    {
-      "id": "ca6d1f7e54bb99f1fcac7df355442e6f00b86211",
-      "title": "Learning to Route Languages for Multilingual Policy Optimization",
-      "authors": [
-        "Geyang Guo",
-        "H. Wakaki",
-        "Yuki Mitsufuji",
-        "Alan Ritter",
-        "Wei Xu"
-      ],
-      "topAuthors": [
-        {
-          "name": "Yuki Mitsufuji",
-          "hIndex": 36,
-          "authorId": "2744777"
-        },
-        {
-          "name": "Alan Ritter",
-          "hIndex": 11,
-          "authorId": "2253466149"
-        }
-      ],
-      "affiliations": [
-        "Sony Group Corporation"
-      ],
-      "year": 2026,
-      "venue": "arXiv.org",
-      "publicationDate": "2026-05-25",
-      "summary": "This work proposes language-routed policy optimization (LRPO), an online policy optimization framework that treats language as a selectable variable and consistently improves multilingual performance, demonstrating that adaptive language routing enables effective cross-lingual knowledge exploitation for training.",
-      "url": "https://www.semanticscholar.org/paper/ca6d1f7e54bb99f1fcac7df355442e6f00b86211",
-      "doi": "10.48550/arXiv.2605.25360",
-      "arxivId": "2605.25360",
+      "year": 2025,
+      "venue": "Proceedings of the 5th Workshop on Multilingual Representation Learning (MRL 2025)",
+      "publicationDate": "2025-06-14",
+      "summary": "This paper investigates the naturally emerging representation alignment in LLMs, particularly in the middle layers, and its implications for disentangling language-specific and language-agnostic information, and proposes Inference-Time Language Control (ITLC), a novel method that leverages latent injection to enable precise cross-lingual language control and mitigate language confusion in LLMs.",
+      "url": "https://www.semanticscholar.org/paper/d6811623ec8a359768359c6cefd6b33cd8c1841b",
+      "doi": "10.48550/arXiv.2506.12450",
+      "arxivId": "2506.12450",
       "pdf": null,
-      "citationCount": 1,
-      "referenceCount": 43,
-      "influentialCitationCount": 0,
-      "source": null,
-      "addedAt": "2026-12-16",
-      "overlap": 2,
-      "direction": "forward",
-      "score": 88.00001832109893,
-      "why": "cites 2 in your list",
-      "fromReferences": false,
-      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
-      "batchPrNumber": 27,
-      "batchBranch": "recs/most-connected"
-    },
-    {
-      "id": "ae176cac16f67cfb133828c545460c652b71d3a3",
-      "title": "Cross-lingual Transfer of Reward Models in Multilingual Alignment",
-      "authors": [
-        "Jiwoo Hong",
-        "Noah Lee",
-        "Rodrigo Mart'inez-Castano",
-        "C. Rodríguez",
-        "James Thorne"
-      ],
-      "topAuthors": [
-        {
-          "name": "Jiwoo Hong",
-          "hIndex": 11,
-          "authorId": "2290955335"
-        },
-        {
-          "name": "Noah Lee",
-          "hIndex": 8,
-          "authorId": "2291076200"
-        }
-      ],
-      "affiliations": [
-        "Korea Advanced Institute of Science and Technology"
-      ],
-      "year": 2024,
-      "venue": "North American Chapter of the Association for Computational Linguistics",
-      "publicationDate": "2024-10-23",
-      "summary": "This work investigates the cross-lingual transfer of RMs trained in diverse languages, primarily from English, and demonstrates the strong cross-lingual transfer of English RMs, exceeding target language RMs by 3~4% average increase in Multilingual RewardBench.",
-      "url": "https://www.semanticscholar.org/paper/ae176cac16f67cfb133828c545460c652b71d3a3",
-      "doi": "10.48550/arXiv.2410.18027",
-      "arxivId": "2410.18027",
-      "pdf": null,
-      "citationCount": 21,
-      "referenceCount": 62,
+      "citationCount": 8,
+      "referenceCount": 81,
       "influentialCitationCount": 1,
       "source": null,
       "addedAt": "2026-12-16",
-      "overlap": 2,
+      "overlap": 4,
       "direction": "forward",
-      "score": 87.40923928285808,
-      "why": "cites 2 in your list",
+      "score": 63.756715424572505,
+      "why": "cites 4 in your list",
       "fromReferences": false,
       "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
       "batchPrNumber": 27,
       "batchBranch": "recs/most-connected"
     },
     {
-      "id": "c5b4f910cd28d38cb8327a291f1a1d2dc12eeb84",
-      "title": "Mitigating Cross-Lingual Cultural Inconsistencies in LLMs via Consensus-Driven Preference Optimisation",
+      "id": "809cc93921e4698bde891475254ad6dfba33d03b",
+      "title": "How Multilingual is Multilingual BERT?",
       "authors": [
-        "Lucas Resck",
-        "Isabelle Augenstein",
-        "A. Korhonen"
+        "T. Pires",
+        "E. Schlinger",
+        "Dan Garrette"
       ],
       "topAuthors": [
         {
-          "name": "A. Korhonen",
-          "hIndex": 60,
-          "authorId": "145762466"
+          "name": "Dan Garrette",
+          "hIndex": 26,
+          "authorId": "2758616"
         },
         {
-          "name": "Lucas Resck",
-          "hIndex": 5,
-          "authorId": "2164014168"
+          "name": "T. Pires",
+          "hIndex": 12,
+          "authorId": "13455512"
         }
       ],
       "affiliations": [
-        "University of Cambridge"
+        "Google DeepMind"
+      ],
+      "year": 2019,
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "publicationDate": "2019-06-04",
+      "summary": "It is concluded that M-BERT does create multilingual representations, but that these representations exhibit systematic deficiencies affecting certain language pairs, and that the model can find translation pairs.",
+      "url": "https://www.semanticscholar.org/paper/809cc93921e4698bde891475254ad6dfba33d03b",
+      "doi": "10.18653/v1/P19-1493",
+      "arxivId": "1906.01502",
+      "pdf": "https://www.aclweb.org/anthology/P19-1493.pdf",
+      "citationCount": 1954,
+      "referenceCount": 19,
+      "influentialCitationCount": 144,
+      "source": null,
+      "addedAt": "2026-12-16",
+      "overlap": 13,
+      "direction": "backward",
+      "score": 63.32862438939384,
+      "why": "cited by 13 in your list",
+      "fromReferences": false,
+      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
+      "batchPrNumber": 27,
+      "batchBranch": "recs/most-connected"
+    },
+    {
+      "id": "ce8b29d556cbf752331f679bd48d4b9f2c9f127f",
+      "title": "Where's Waldo? Query-language Preference under Cross-lingual Knowledge Disparities",
+      "authors": [
+        "Dayeon Ki",
+        "Ruochen Zhang",
+        "Silviu Cucerzan",
+        "Ryen W. White",
+        "Ning Gao"
+      ],
+      "topAuthors": [
+        {
+          "name": "Ruochen Zhang",
+          "hIndex": 13,
+          "authorId": "49775305"
+        },
+        {
+          "name": "Silviu Cucerzan",
+          "hIndex": 13,
+          "authorId": "73040249"
+        }
+      ],
+      "affiliations": [
+        "Brown University",
+        "Microsoft Research"
       ],
       "year": 2026,
       "venue": "arXiv.org",
-      "publicationDate": "2026-04-02",
-      "summary": "Early decoding of intermediate layers reveals that MLLMs implicitly personalise outputs towards the prompt language's stereotypical culture as forward-pass representations stabilise, and introduces Singleton Fleiss's $\\kappa_S$, a metric mathematically resilient to hallucinations.",
-      "url": "https://www.semanticscholar.org/paper/c5b4f910cd28d38cb8327a291f1a1d2dc12eeb84",
-      "doi": "10.48550/arXiv.2605.12515",
-      "arxivId": "2605.12515",
+      "publicationDate": "2026-09-30",
+      "summary": "Waldo, a multilingual Question-Answering (QA) benchmark constructed from Wikipedia, is introduced, finding that when one language edition merely lacks the relevant fact, models generally use evidence from the other language regardless of the query language, while under conflicting accounts, model responses strongly align with the document in the query language.",
+      "url": "https://www.semanticscholar.org/paper/ce8b29d556cbf752331f679bd48d4b9f2c9f127f",
+      "doi": "10.48550/arXiv.2610.00606",
+      "arxivId": "2610.00606",
       "pdf": null,
-      "citationCount": 3,
-      "referenceCount": 41,
+      "citationCount": 1,
+      "referenceCount": 83,
       "influentialCitationCount": 0,
       "source": null,
       "addedAt": "2026-12-16",
-      "overlap": 2,
+      "overlap": 3,
       "direction": "forward",
-      "score": 87.3698579585475,
-      "why": "cites 2 in your list",
+      "score": 62.607393508163824,
+      "why": "cites 3 in your list",
       "fromReferences": false,
       "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
       "batchPrNumber": 27,
       "batchBranch": "recs/most-connected"
     },
     {
-      "id": "a872d76e30bdeb73bb04465edb50c4541c94c8b4",
-      "title": "Unveiling Language Routing Isolation in Multilingual MoE Models for Interpretable Subnetwork Adaptation",
+      "id": "1206c43bd328ab392a278161851a92c5b6fc88b3",
+      "title": "Mechanistic Understanding and Mitigation of Language Confusion in English-Centric Large Language Models",
       "authors": [
-        "Ke-Ning Zheng",
-        "Wei-Chieh Huang",
-        "Jia-Hao Huo",
-        "Zhong-Hao Li",
-        "Henry Peng Zou",
-        "Yibo Yan",
-        "Xin Zou",
-        "Jun-Gang Li",
-        "Han-Rong Zhang",
-        "Xu-Ming Hu",
-        "Philip S. Yu"
+        "Ercong Nie",
+        "Helmut Schmid",
+        "Hinrich Schutze"
       ],
       "topAuthors": [
         {
-          "name": "Yibo Yan",
-          "hIndex": 24,
-          "authorId": "2262511952"
+          "name": "Hinrich Schutze",
+          "hIndex": 23,
+          "authorId": "2130001188"
         },
         {
-          "name": "Henry Peng Zou",
-          "hIndex": 22,
-          "authorId": "2261285492"
+          "name": "Ercong Nie",
+          "hIndex": 13,
+          "authorId": "2197254657"
         }
       ],
       "affiliations": [
-        "University of Illinois Chicago"
-      ],
-      "year": 2026,
-      "venue": "Conference on Empirical Methods in Natural Language Processing",
-      "publicationDate": "2026-04-04",
-      "summary": "A systematic analysis of expert routing patterns in MoE models reveals Language Routing Isolation, in which high- and low-resource languages tend to activate largely disjoint expert sets, and proposes RISE, a framework that exploits routing isolation to identify and adapt language-specific expert subnetworks.",
-      "url": "https://www.semanticscholar.org/paper/a872d76e30bdeb73bb04465edb50c4541c94c8b4",
-      "doi": "10.48550/arXiv.2604.03592",
-      "arxivId": "2604.03592",
-      "pdf": null,
-      "citationCount": 6,
-      "referenceCount": 32,
-      "influentialCitationCount": 3,
-      "source": null,
-      "addedAt": "2026-12-16",
-      "overlap": 2,
-      "direction": "forward",
-      "score": 87.18677171531355,
-      "why": "cites 2 in your list",
-      "fromReferences": false,
-      "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
-      "batchPrNumber": 27,
-      "batchBranch": "recs/most-connected"
-    },
-    {
-      "id": "ff6cee9ee319579546fadd890e69974c8ec4672a",
-      "title": "Middle-Layer Representation Alignment for Cross-Lingual Transfer in Fine-Tuned LLMs",
-      "authors": [
-        "Danni Liu",
-        "J. Niehues"
-      ],
-      "topAuthors": [
-        {
-          "name": "J. Niehues",
-          "hIndex": 41,
-          "authorId": "2920247"
-        },
-        {
-          "name": "Danni Liu",
-          "hIndex": 12,
-          "authorId": "1609468282"
-        }
-      ],
-      "affiliations": [
-        "Karlsruhe Institute of Technology"
+        "Centre for Information and Language Processing, LMU Munich"
       ],
       "year": 2025,
-      "venue": "Annual Meeting of the Association for Computational Linguistics",
-      "publicationDate": "2025-02-20",
-      "summary": "This work discovers that middle layers exhibit the strongest potential for cross-lingual alignment, and proposes a middle-layer alignment objective integrated into task-specific training, which is robust to the choice of alignment languages and generalizes to languages unseen during alignment.",
-      "url": "https://www.semanticscholar.org/paper/ff6cee9ee319579546fadd890e69974c8ec4672a",
-      "doi": "10.48550/arXiv.2502.14830",
-      "arxivId": "2502.14830",
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "publicationDate": "2025-05-22",
+      "summary": "This work presents the first mechanistic interpretability (MI) study of language confusion, combining behavioral benchmarking with neuron-level analysis, and demonstrates that editing a small set of critical neurons substantially mitigates confusion while largely preserving general competence and fluency.",
+      "url": "https://www.semanticscholar.org/paper/1206c43bd328ab392a278161851a92c5b6fc88b3",
+      "doi": "10.48550/arXiv.2505.16538",
+      "arxivId": "2505.16538",
       "pdf": null,
-      "citationCount": 54,
-      "referenceCount": 91,
-      "influentialCitationCount": 3,
+      "citationCount": 16,
+      "referenceCount": 69,
+      "influentialCitationCount": 1,
       "source": null,
       "addedAt": "2026-12-16",
-      "overlap": 2,
+      "overlap": 4,
       "direction": "forward",
-      "score": 86.8909229891954,
-      "why": "cites 2 in your list",
+      "score": 62.591511603570495,
+      "why": "cites 4 in your list",
       "fromReferences": false,
       "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
       "batchPrNumber": 27,
       "batchBranch": "recs/most-connected"
     },
     {
-      "id": "6516522f67d9701463b19c2356dc15bc91ac6d3e",
-      "title": "CCL-XCoT: An Eﬀicient Cross-Lingual Knowledge Transfer Method for Mitigating Hallucination Generation",
+      "id": "bebeae13e2dd965fc381ea2bc2d4633bc1b0da20",
+      "title": "On the Entity-Level Alignment in Crosslingual Consistency",
       "authors": [
-        "Wei-Hua Zheng",
-        "Ka-Wei Lee",
-        "Zheng-Yuan Liu",
-        "Kui Wu",
-        "AiTi Aw",
-        "Bo-Wei Zou"
+        "Yihong Liu",
+        "Mingyang Wang",
+        "François Yvon",
+        "Hinrich Schutze"
       ],
       "topAuthors": [
         {
-          "name": "AiTi Aw",
-          "hIndex": 16,
-          "authorId": "1829583"
+          "name": "Hinrich Schutze",
+          "hIndex": 23,
+          "authorId": "2130001188"
         },
         {
-          "name": "Zheng-Yuan Liu",
-          "hIndex": 7,
-          "authorId": "2342762127"
+          "name": "Yihong Liu",
+          "hIndex": 12,
+          "authorId": "2107995084"
         }
       ],
-      "affiliations": [],
-      "year": null,
-      "venue": null,
-      "publicationDate": null,
-      "summary": "",
-      "url": "https://www.semanticscholar.org/paper/6516522f67d9701463b19c2356dc15bc91ac6d3e",
-      "doi": null,
-      "arxivId": null,
+      "affiliations": [
+        "CIS, LMU Munich"
+      ],
+      "year": 2025,
+      "venue": "arXiv.org",
+      "publicationDate": "2025-10-11",
+      "summary": "SubSub and SubInj are proposed, two effective methods that integrate English translations of subjects into prompts across languages, leading to substantial gains in both factual recall accuracy and consistency and reinforce the entity representation alignment through model's internal pivot-language processing.",
+      "url": "https://www.semanticscholar.org/paper/bebeae13e2dd965fc381ea2bc2d4633bc1b0da20",
+      "doi": "10.48550/arXiv.2510.10280",
+      "arxivId": "2510.10280",
       "pdf": null,
-      "citationCount": 0,
-      "referenceCount": 43,
-      "influentialCitationCount": 0,
+      "citationCount": 4,
+      "referenceCount": 29,
+      "influentialCitationCount": 1,
       "source": null,
       "addedAt": "2026-12-16",
-      "overlap": 2,
+      "overlap": 3,
       "direction": "forward",
-      "score": 86.43697176321933,
-      "why": "cites 2 in your list",
+      "score": 62.51629549465213,
+      "why": "cites 3 in your list",
       "fromReferences": false,
       "batchPrUrl": "https://github.com/avijit-thawani/niyati-literature/pull/27",
       "batchPrNumber": 27,

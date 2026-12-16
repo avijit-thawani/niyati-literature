@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:32:20.977Z",
+  "updatedAt": "2026-12-16T15:27:42.371Z",
   "core": [
     {
       "id": "41c3acd6b81b746279f0dbb0f4052d8bef9f1c95",
@@ -829,7 +829,7 @@
         },
         {
           "name": "Kartik Sharma",
-          "hIndex": 8,
+          "hIndex": 9,
           "authorId": "1571168324"
         }
       ],
@@ -1026,7 +1026,7 @@
         },
         {
           "name": "Eric Villemonte de la Clergerie",
-          "hIndex": 26,
+          "hIndex": 27,
           "authorId": "1400417301"
         }
       ],
@@ -1148,7 +1148,7 @@
         },
         {
           "name": "Xiang Wang",
-          "hIndex": 19,
+          "hIndex": 20,
           "authorId": "2257436645"
         }
       ],
@@ -1178,7 +1178,7 @@
       "topAuthors": [
         {
           "name": "Lucas Bandarkar",
-          "hIndex": 7,
+          "hIndex": 8,
           "authorId": "2091417351"
         },
         {
@@ -2249,7 +2249,7 @@
       "topAuthors": [
         {
           "name": "Christopher Callison-Burch",
-          "hIndex": 17,
+          "hIndex": 18,
           "authorId": "2266396865"
         },
         {
@@ -2446,7 +2446,7 @@
       "topAuthors": [
         {
           "name": "B. Haddow",
-          "hIndex": 47,
+          "hIndex": 46,
           "authorId": "2259100"
         },
         {
@@ -3214,7 +3214,7 @@
       "doi": "10.18653/v1/P18-1143",
       "arxivId": null,
       "pdf": "https://www.aclweb.org/anthology/P18-1143.pdf",
-      "citationCount": 186,
+      "citationCount": 187,
       "referenceCount": 42,
       "influentialCitationCount": 20,
       "source": "https://doi.org/10.18653/v1/P18-1143",
