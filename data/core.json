@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T10:15:55.593Z",
+  "updatedAt": "2026-12-21T12:01:28.595Z",
   "core": [
     {
       "id": "41c3acd6b81b746279f0dbb0f4052d8bef9f1c95",
@@ -1629,7 +1629,7 @@
       "doi": "10.48550/arXiv.2406.13229",
       "arxivId": "2406.13229",
       "pdf": null,
-      "citationCount": 58,
+      "citationCount": 59,
       "referenceCount": 40,
       "influentialCitationCount": 2,
       "source": "https://arxiv.org/abs/2406.13229",
@@ -1765,7 +1765,7 @@
       "title": "MT-R1-Zero: Advancing LLM-based Machine Translation via R1-Zero-like Reinforcement Learning",
       "authors": [
         "Zhao-Peng Feng",
-        "Shaosheng Cao",
+        "Shao-Sheng Cao",
         "Jiahan Ren",
         "Jiayuan Su",
         "Rui-Zhe Chen",
@@ -2311,7 +2311,7 @@
       "doi": "10.18653/v1/2024.findings-acl.925",
       "arxivId": "2402.18025",
       "pdf": "https://aclanthology.org/2024.findings-acl.925.pdf",
-      "citationCount": 22,
+      "citationCount": 23,
       "referenceCount": 38,
       "influentialCitationCount": 2,
       "source": "https://arxiv.org/abs/2402.18025",
@@ -3409,7 +3409,7 @@
       "doi": "10.18653/V1/2020.COLING-MAIN.313",
       "arxivId": null,
       "pdf": "https://www.aclweb.org/anthology/2020.coling-main.313.pdf",
-      "citationCount": 304,
+      "citationCount": 305,
       "referenceCount": 127,
       "influentialCitationCount": 33,
       "source": "https://doi.org/10.18653/V1/2020.COLING-MAIN.313",
