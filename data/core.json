@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:53:23.175Z",
+  "updatedAt": "2026-12-23T11:35:29.395Z",
   "core": [
     {
       "id": "41c3acd6b81b746279f0dbb0f4052d8bef9f1c95",
@@ -119,9 +119,9 @@
       "doi": "10.48550/arXiv.2603.16309",
       "arxivId": "2603.16309",
       "pdf": null,
-      "citationCount": 5,
+      "citationCount": 6,
       "referenceCount": 36,
-      "influentialCitationCount": 1,
+      "influentialCitationCount": 2,
       "source": "https://www.semanticscholar.org/paper/7d73071007bc7a36f80f0a6949b39ac7d14778c0",
       "addedAt": "2026-09-12",
       "score": 37.5
@@ -139,7 +139,7 @@
       "topAuthors": [
         {
           "name": "S. Li",
-          "hIndex": 18,
+          "hIndex": 15,
           "authorId": "2295954288"
         },
         {
@@ -428,8 +428,8 @@
       "topAuthors": [
         {
           "name": "Vilém Zouhar",
-          "hIndex": 9,
-          "authorId": "2348542667"
+          "hIndex": 18,
+          "authorId": "1429837660"
         },
         {
           "name": "Patrícia Schmidtová",
@@ -438,8 +438,8 @@
         }
       ],
       "affiliations": [
-        "University of Amsterdam",
-        "Johns Hopkins University"
+        "ETH Zürich",
+        "University of Amsterdam"
       ],
       "year": 2025,
       "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
@@ -632,9 +632,9 @@
           "authorId": "7519068"
         },
         {
-          "name": "C. España-Bonet",
-          "hIndex": 19,
-          "authorId": "1402921001"
+          "name": "Rachel Bawden",
+          "hIndex": 20,
+          "authorId": "48983885"
         }
       ],
       "affiliations": [
@@ -862,7 +862,7 @@
       "topAuthors": [
         {
           "name": "Ondrej Bojar",
-          "hIndex": 49,
+          "hIndex": 48,
           "authorId": "143832874"
         },
         {
@@ -1058,7 +1058,7 @@
       "topAuthors": [
         {
           "name": "Andre Niyongabo Rubungo",
-          "hIndex": 9,
+          "hIndex": 13,
           "authorId": "1988673056"
         },
         {
@@ -1349,7 +1349,7 @@
       "doi": "10.48550/arXiv.2509.20045",
       "arxivId": "2509.20045",
       "pdf": null,
-      "citationCount": 21,
+      "citationCount": 22,
       "referenceCount": 41,
       "influentialCitationCount": 1,
       "source": "https://arxiv.org/abs/2509.20045",
@@ -1426,7 +1426,7 @@
       "doi": "10.18653/v1/2023.emnlp-main.854",
       "arxivId": "2305.14280",
       "pdf": "https://aclanthology.org/2023.emnlp-main.854.pdf",
-      "citationCount": 30,
+      "citationCount": 31,
       "referenceCount": 45,
       "influentialCitationCount": 2,
       "source": "https://arxiv.org/abs/2305.14280",
@@ -1653,7 +1653,7 @@
       "topAuthors": [
         {
           "name": "A. Pentland",
-          "hIndex": 91,
+          "hIndex": 90,
           "authorId": "1682773"
         },
         {
@@ -1753,7 +1753,7 @@
       "doi": "10.48550/arXiv.2010.05874",
       "arxivId": "2010.05874",
       "pdf": null,
-      "citationCount": 289,
+      "citationCount": 290,
       "referenceCount": 55,
       "influentialCitationCount": 35,
       "source": "https://arxiv.org/abs/2010.05874",
@@ -1862,7 +1862,7 @@
         },
         {
           "name": "Vedanuj Goswami",
-          "hIndex": 23,
+          "hIndex": 22,
           "authorId": "28554843"
         }
       ],
@@ -2032,7 +2032,7 @@
       "doi": "10.48550/arXiv.2503.21073",
       "arxivId": "2503.21073",
       "pdf": null,
-      "citationCount": 49,
+      "citationCount": 51,
       "referenceCount": 52,
       "influentialCitationCount": 1,
       "source": "https://arxiv.org/abs/2503.21073",
@@ -2097,7 +2097,7 @@
         },
         {
           "name": "Leshem Choshen",
-          "hIndex": 37,
+          "hIndex": 38,
           "authorId": "41019330"
         }
       ],
@@ -2427,7 +2427,7 @@
       "doi": "10.48550/arXiv.2510.26024",
       "arxivId": "2510.26024",
       "pdf": null,
-      "citationCount": 7,
+      "citationCount": 8,
       "referenceCount": 50,
       "influentialCitationCount": 0,
       "source": "https://arxiv.org/abs/2510.26024",
@@ -2446,7 +2446,7 @@
       "topAuthors": [
         {
           "name": "B. Haddow",
-          "hIndex": 46,
+          "hIndex": 47,
           "authorId": "2259100"
         },
         {
@@ -2480,7 +2480,7 @@
         "Zhi-Wei Zhang",
         "Zihe Liu",
         "Xinyue Lou",
-        "Ji-Nan Xu",
+        "Jinan Xu",
         "Fan-Dong Meng",
         "Kai-Yu Huang"
       ],
@@ -2492,7 +2492,7 @@
         },
         {
           "name": "Yi-Jin Liu",
-          "hIndex": 11,
+          "hIndex": 12,
           "authorId": "2108060455"
         }
       ],
@@ -2586,7 +2586,7 @@
       "doi": "10.48550/arXiv.2402.16438",
       "arxivId": "2402.16438",
       "pdf": null,
-      "citationCount": 167,
+      "citationCount": 168,
       "referenceCount": 49,
       "influentialCitationCount": 18,
       "source": "https://arxiv.org/abs/2402.16438",
@@ -2629,7 +2629,7 @@
       "doi": "10.48550/arXiv.2504.04264",
       "arxivId": "2504.04264",
       "pdf": null,
-      "citationCount": 70,
+      "citationCount": 71,
       "referenceCount": 32,
       "influentialCitationCount": 7,
       "source": "https://arxiv.org/abs/2504.04264",
@@ -3215,7 +3215,7 @@
       "arxivId": null,
       "pdf": "https://www.aclweb.org/anthology/P18-1143.pdf",
       "citationCount": 188,
-      "referenceCount": 42,
+      "referenceCount": 41,
       "influentialCitationCount": 20,
       "source": "https://doi.org/10.18653/v1/P18-1143",
       "addedAt": "2026-09-23",
@@ -3239,7 +3239,7 @@
         },
         {
           "name": "Alexandre Berard",
-          "hIndex": 16,
+          "hIndex": 15,
           "authorId": "3449364"
         }
       ],
@@ -3254,7 +3254,7 @@
       "doi": "10.48550/arXiv.2406.20052",
       "arxivId": "2406.20052",
       "pdf": null,
-      "citationCount": 124,
+      "citationCount": 126,
       "referenceCount": 52,
       "influentialCitationCount": 17,
       "source": "https://arxiv.org/abs/2406.20052",
@@ -3409,9 +3409,9 @@
       "doi": "10.18653/V1/2020.COLING-MAIN.313",
       "arxivId": null,
       "pdf": "https://www.aclweb.org/anthology/2020.coling-main.313.pdf",
-      "citationCount": 306,
-      "referenceCount": 127,
-      "influentialCitationCount": 33,
+      "citationCount": 308,
+      "referenceCount": 126,
+      "influentialCitationCount": 34,
       "source": "https://doi.org/10.18653/V1/2020.COLING-MAIN.313",
       "addedAt": "2026-09-23",
       "score": 50
