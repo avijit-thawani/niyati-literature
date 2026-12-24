@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T11:35:29.395Z",
+  "updatedAt": "2026-12-24T11:51:56.893Z",
   "core": [
     {
       "id": "41c3acd6b81b746279f0dbb0f4052d8bef9f1c95",
@@ -1598,7 +1598,7 @@
       "influentialCitationCount": 2,
       "source": "https://arxiv.org/abs/2505.14824",
       "addedAt": "2026-09-23",
-      "score": 50
+      "score": 37.5
     },
     {
       "id": "3b869bd70517c9b3b74bed854c30ae42060c2b20",
@@ -1678,7 +1678,7 @@
       "influentialCitationCount": 4,
       "source": "https://arxiv.org/abs/2510.22037",
       "addedAt": "2026-09-23",
-      "score": 25
+      "score": 12.5
     },
     {
       "id": "710763f2a9fddbbb2cf47adc542ea7b7ef161eac",
@@ -2671,7 +2671,7 @@
       "doi": "10.18653/2026.findings-emnlp.2021",
       "arxivId": "2607.02235",
       "pdf": "https://aclanthology.org/2026.findings-emnlp.2021.pdf",
-      "citationCount": 3,
+      "citationCount": 4,
       "referenceCount": 90,
       "influentialCitationCount": 0,
       "source": "https://arxiv.org/abs/2607.02235",
@@ -3254,7 +3254,7 @@
       "doi": "10.48550/arXiv.2406.20052",
       "arxivId": "2406.20052",
       "pdf": null,
-      "citationCount": 126,
+      "citationCount": 127,
       "referenceCount": 52,
       "influentialCitationCount": 17,
       "source": "https://arxiv.org/abs/2406.20052",
@@ -3300,7 +3300,7 @@
       "influentialCitationCount": 3,
       "source": "https://arxiv.org/abs/2510.07300",
       "addedAt": "2026-09-23",
-      "score": 25
+      "score": 0
     },
     {
       "id": "1649e2baad47016580e8eccfb59fe3c657cf1036",
