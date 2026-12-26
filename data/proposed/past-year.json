@@ -1,0 +1,56 @@
+{
+  "window": "past year",
+  "proposedAt": "2026-12-26T11:08:04.160Z",
+  "papers": [
+    {
+      "id": "24005c82ef5b7300f052aedf096057a294518bf2",
+      "link": "https://arxiv.org/abs/2609.19291",
+      "title": "Why Pretraining Fails to Share Cross-Lingual Knowledge"
+    },
+    {
+      "id": "4dff5c93a4cb73f619ec2472b42066ac29e28bff",
+      "link": "https://arxiv.org/abs/2609.06381",
+      "title": "Cross-Lingual Representation Alignment by Token-Level Optimal Transport in a Language-Agnostic Space"
+    },
+    {
+      "id": "5b1980a27b400bdf74eb93c3cffbd9d29e739703",
+      "link": "https://doi.org/10.32604/cmes.2026.075507",
+      "title": "Advancing Large Language Models for Low-Resource Languages: A Systematic Review of Pretraining, Adaptation, and Ethical Challenges"
+    },
+    {
+      "id": "2e02fdd5b211e0b63b14a239c55d694203a78da9",
+      "link": "https://doi.org/10.5281/zenodo.25160053",
+      "title": "Beyond Surface Benchmarks: A Structural-Mechanistic Position on Foundation Models for Tamil, with Evidence from Tokenization and Latent Language"
+    },
+    {
+      "id": "522c17e210a7c74552306ed7db070003e6a29586",
+      "link": "https://doi.org/10.1109/TASLPRO.2026.3687034",
+      "title": "Enhancing Multilingual Capabilities of Large Language Models With Bidirectional Cross-Lingual Consistency Regularization"
+    },
+    {
+      "id": "8820a2141c06ded9c2de85df323d4ad8679ccfb1",
+      "link": "https://arxiv.org/abs/2609.16967",
+      "title": "Target-Language Generation in Multilingual Models: Activation Steering and Optimal Control"
+    },
+    {
+      "id": "ce8b29d556cbf752331f679bd48d4b9f2c9f127f",
+      "link": "https://arxiv.org/abs/2610.00606",
+      "title": "Where's Waldo? Query-language Preference under Cross-lingual Knowledge Disparities"
+    },
+    {
+      "id": "0936e9c8fd95cd382335148c4b69d809a2571db0",
+      "link": "https://arxiv.org/abs/2602.16660",
+      "title": "Align Once, Benefit Multilingually: Enforcing Multilingual Consistency for LLM Safety Alignment"
+    },
+    {
+      "id": "7e86ecf3173c384388f2887a39d635daa68fb876",
+      "link": "https://arxiv.org/abs/2608.28860",
+      "title": "Latent-Space Intervention for Cross-Lingual Factual Consistency: Consistency Improvements without Accuracy Drops"
+    },
+    {
+      "id": "ad54e051cae43347cde81d89fcbe4472b02d12bf",
+      "link": "https://arxiv.org/abs/2611.10646",
+      "title": "On the Geometric Bottlenecks of Cross-Lingual Knowledge Editing"
+    }
+  ]
+}
