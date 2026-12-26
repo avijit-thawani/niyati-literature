@@ -122,4 +122,43 @@ https://arxiv.org/abs/2410.14387
 # Decolonising Speech and Language Technology
 https://doi.org/10.18653/V1/2020.COLING-MAIN.313
 
+# --- past year ---
+# Why Pretraining Fails to Share Cross-Lingual Knowledge
+#   Leshem Choshen (h=38) · Weizmann Institute, EvalEval prev. MIT, IBM, Huji · 2026 · 0 citations · past year · cites 4 in your list
+https://arxiv.org/abs/2609.19291
 
+# Cross-Lingual Representation Alignment by Token-Level Optimal Transport in a Language-Agnostic Space
+#   Danushka Bollegala (h=18) · RIKEN · 2026 · 2 citations · past year · cites 4 in your list
+https://arxiv.org/abs/2609.06381
+
+# Advancing Large Language Models for Low-Resource Languages: A Systematic Review of Pretraining, Adaptation, and Ethical Challenges
+#   Jia Uddin (h=27) · Multimedia University · 2026 · 19 citations · past year · cites 3 in your list
+https://doi.org/10.32604/cmes.2026.075507
+
+# Beyond Surface Benchmarks: A Structural-Mechanistic Position on Foundation Models for Tamil, with Evidence from Tokenization and Latent Language
+#   Yeshwanth Guru (h=0) · Amrita Vishwa Vidyapeetham · 2026 · 0 citations · past year · cites 3 in your list
+https://doi.org/10.5281/zenodo.25160053
+
+# Enhancing Multilingual Capabilities of Large Language Models With Bidirectional Cross-Lingual Consistency Regularization
+#   Hui Xiong (h=16) · Dalian University of Technology · 2026 · 0 citations · past year · cites 4 in your list
+https://doi.org/10.1109/TASLPRO.2026.3687034
+
+# Target-Language Generation in Multilingual Models: Activation Steering and Optimal Control
+#   James A. Michaelov (h=13) · MIT · 2026 · 1 citations · past year · cites 4 in your list
+https://arxiv.org/abs/2609.16967
+
+# Where's Waldo? Query-language Preference under Cross-lingual Knowledge Disparities
+#   Ruochen Zhang (h=13) · Brown University · 2026 · 1 citations · past year · cites 3 in your list
+https://arxiv.org/abs/2610.00606
+
+# Align Once, Benefit Multilingually: Enforcing Multilingual Consistency for LLM Safety Alignment
+#   Yao-Dong Yang (h=20) · Beijing Academy of Artificial Intelligence · 2026 · 15 citations · past year · cites 4 in your list
+https://arxiv.org/abs/2602.16660
+
+# Latent-Space Intervention for Cross-Lingual Factual Consistency: Consistency Improvements without Accuracy Drops
+#   Anders Søgaard (h=50) · Munich Center for Machine Learning · 2026 · 2 citations · past year · cites 3 in your list
+https://arxiv.org/abs/2608.28860
+
+# On the Geometric Bottlenecks of Cross-Lingual Knowledge Editing
+#   Aastha A. K. Verma (h=5) · Indian Institute of Technology Delhi · 2026 · 0 citations · past year · cites 3 in your list
+https://arxiv.org/abs/2611.10646
