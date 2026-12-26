@@ -1,0 +1,11 @@
+{
+  "window": "past month",
+  "proposedAt": "2026-12-26T11:08:01.676Z",
+  "papers": [
+    {
+      "id": "8510a4786fecf960f034428447999dfdfc3731ea",
+      "link": "https://arxiv.org/abs/2612.15402",
+      "title": "MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing"
+    }
+  ]
+}
