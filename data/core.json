@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T11:13:50.222Z",
+  "updatedAt": "2026-12-28T13:21:10.270Z",
   "core": [
     {
       "id": "41c3acd6b81b746279f0dbb0f4052d8bef9f1c95",
@@ -3214,7 +3214,7 @@
       "doi": "10.18653/v1/P18-1143",
       "arxivId": null,
       "pdf": "https://www.aclweb.org/anthology/P18-1143.pdf",
-      "citationCount": 189,
+      "citationCount": 190,
       "referenceCount": 41,
       "influentialCitationCount": 20,
       "source": "https://doi.org/10.18653/v1/P18-1143",
