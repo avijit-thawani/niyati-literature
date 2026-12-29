@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T13:21:10.270Z",
+  "updatedAt": "2026-12-29T12:46:44.610Z",
   "core": [
     {
       "id": "41c3acd6b81b746279f0dbb0f4052d8bef9f1c95",
@@ -693,7 +693,7 @@
       "influentialCitationCount": 0,
       "source": "https://www.semanticscholar.org/paper/ffa62b841c97ed258079cc68a5eff1b830d527b6",
       "addedAt": "2026-09-12",
-      "score": 25
+      "score": 12.5
     },
     {
       "id": "4328a6ad84517306e4c8d423c94690ade44c196b",
@@ -1121,7 +1121,7 @@
       "doi": "10.18653/v1/2021.findings-emnlp.410",
       "arxivId": null,
       "pdf": "https://aclanthology.org/2021.findings-emnlp.410.pdf",
-      "citationCount": 107,
+      "citationCount": 108,
       "referenceCount": 46,
       "influentialCitationCount": 4,
       "source": "MAD-G: Multilingual Adapter Generation for Efficient Cross-Lingual Transfer",
@@ -1386,7 +1386,7 @@
       "doi": "10.18653/v1/2023.emnlp-main.71",
       "arxivId": "2311.18034",
       "pdf": "https://aclanthology.org/2023.emnlp-main.71.pdf",
-      "citationCount": 29,
+      "citationCount": 30,
       "referenceCount": 31,
       "influentialCitationCount": 1,
       "source": "https://arxiv.org/abs/2311.18034",
@@ -1629,7 +1629,7 @@
       "doi": "10.48550/arXiv.2406.13229",
       "arxivId": "2406.13229",
       "pdf": null,
-      "citationCount": 59,
+      "citationCount": 60,
       "referenceCount": 40,
       "influentialCitationCount": 2,
       "source": "https://arxiv.org/abs/2406.13229",
