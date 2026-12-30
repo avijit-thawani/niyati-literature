@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T12:46:44.610Z",
+  "updatedAt": "2026-12-30T12:04:30.150Z",
   "core": [
     {
       "id": "41c3acd6b81b746279f0dbb0f4052d8bef9f1c95",
@@ -36,14 +36,14 @@
           "authorId": "3444222"
         },
         {
-          "name": "Jesujoba Oluwadara Alabi",
-          "hIndex": 20,
-          "authorId": "122367036"
+          "name": "Vilém Zouhar",
+          "hIndex": 21,
+          "authorId": "1429837660"
         }
       ],
       "affiliations": [
         "University of Edinburgh",
-        "Spoken Language Systems (LSV) group, Saarland University"
+        "ETH Zürich"
       ],
       "year": 2026,
       "venue": "arXiv.org",
@@ -184,7 +184,7 @@
         },
         {
           "name": "Vilém Zouhar",
-          "hIndex": 18,
+          "hIndex": 21,
           "authorId": "1429837660"
         }
       ],
@@ -428,7 +428,7 @@
       "topAuthors": [
         {
           "name": "Vilém Zouhar",
-          "hIndex": 18,
+          "hIndex": 21,
           "authorId": "1429837660"
         },
         {
@@ -688,7 +688,7 @@
       "doi": "10.63317/3pn9smyw6t3m",
       "arxivId": "2305.14012",
       "pdf": "http://www.lrec-conf.org/proceedings/lrec-coling-2024/pdf/2024.main-1.1526.pdf",
-      "citationCount": 4,
+      "citationCount": 5,
       "referenceCount": 46,
       "influentialCitationCount": 0,
       "source": "https://www.semanticscholar.org/paper/ffa62b841c97ed258079cc68a5eff1b830d527b6",
@@ -1236,7 +1236,7 @@
       "doi": "10.48550/arXiv.2502.10361",
       "arxivId": "2502.10361",
       "pdf": null,
-      "citationCount": 49,
+      "citationCount": 50,
       "referenceCount": 99,
       "influentialCitationCount": 6,
       "source": "https://arxiv.org/abs/2502.10361",
@@ -1292,7 +1292,7 @@
       "topAuthors": [
         {
           "name": "Graham Neubig",
-          "hIndex": 96,
+          "hIndex": 97,
           "authorId": "1700325"
         },
         {
@@ -2032,7 +2032,7 @@
       "doi": "10.48550/arXiv.2503.21073",
       "arxivId": "2503.21073",
       "pdf": null,
-      "citationCount": 53,
+      "citationCount": 54,
       "referenceCount": 52,
       "influentialCitationCount": 2,
       "source": "https://arxiv.org/abs/2503.21073",
@@ -2156,7 +2156,7 @@
       "doi": "10.48550/arXiv.2509.13930",
       "arxivId": "2509.13930",
       "pdf": null,
-      "citationCount": 15,
+      "citationCount": 16,
       "referenceCount": 77,
       "influentialCitationCount": 0,
       "source": "https://arxiv.org/abs/2509.13930",
@@ -2185,7 +2185,7 @@
       "doi": null,
       "arxivId": null,
       "pdf": null,
-      "citationCount": 18,
+      "citationCount": 19,
       "referenceCount": 35,
       "influentialCitationCount": 1,
       "source": "https://www.semanticscholar.org/paper/37acde6b15451a15e818baed703d49a1aaf6bf59",
@@ -2629,9 +2629,9 @@
       "doi": "10.48550/arXiv.2504.04264",
       "arxivId": "2504.04264",
       "pdf": null,
-      "citationCount": 72,
+      "citationCount": 73,
       "referenceCount": 32,
-      "influentialCitationCount": 7,
+      "influentialCitationCount": 8,
       "source": "https://arxiv.org/abs/2504.04264",
       "addedAt": "2026-09-23",
       "score": 62.5
