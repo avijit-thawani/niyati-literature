@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:04:30.150Z",
+  "updatedAt": "2026-12-31T12:43:51.271Z",
   "core": [
     {
       "id": "41c3acd6b81b746279f0dbb0f4052d8bef9f1c95",
@@ -1598,7 +1598,7 @@
       "influentialCitationCount": 2,
       "source": "https://arxiv.org/abs/2505.14824",
       "addedAt": "2026-09-23",
-      "score": 37.5
+      "score": 50
     },
     {
       "id": "3b869bd70517c9b3b74bed854c30ae42060c2b20",
@@ -1678,7 +1678,7 @@
       "influentialCitationCount": 4,
       "source": "https://arxiv.org/abs/2510.22037",
       "addedAt": "2026-09-23",
-      "score": 12.5
+      "score": 25
     },
     {
       "id": "710763f2a9fddbbb2cf47adc542ea7b7ef161eac",
@@ -2586,7 +2586,7 @@
       "doi": "10.48550/arXiv.2402.16438",
       "arxivId": "2402.16438",
       "pdf": null,
-      "citationCount": 169,
+      "citationCount": 170,
       "referenceCount": 49,
       "influentialCitationCount": 18,
       "source": "https://arxiv.org/abs/2402.16438",
@@ -3254,7 +3254,7 @@
       "doi": "10.48550/arXiv.2406.20052",
       "arxivId": "2406.20052",
       "pdf": null,
-      "citationCount": 129,
+      "citationCount": 130,
       "referenceCount": 52,
       "influentialCitationCount": 17,
       "source": "https://arxiv.org/abs/2406.20052",
@@ -3300,7 +3300,7 @@
       "influentialCitationCount": 3,
       "source": "https://arxiv.org/abs/2510.07300",
       "addedAt": "2026-09-23",
-      "score": 0
+      "score": 25
     },
     {
       "id": "1649e2baad47016580e8eccfb59fe3c657cf1036",
