@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:43:51.271Z",
+  "updatedAt": "2027-01-01T12:56:21.412Z",
   "core": [
     {
       "id": "41c3acd6b81b746279f0dbb0f4052d8bef9f1c95",
@@ -1002,7 +1002,7 @@
       "doi": "10.18653/v1/2021.emnlp-main.257",
       "arxivId": "2109.07306",
       "pdf": "https://aclanthology.org/2021.emnlp-main.257.pdf",
-      "citationCount": 36,
+      "citationCount": 37,
       "referenceCount": 43,
       "influentialCitationCount": 2,
       "source": "Allocating Large Vocabulary Capacity for Cross-Lingual Language Model Pre-Training",
@@ -1041,7 +1041,7 @@
       "doi": "10.18653/v1/2022.findings-emnlp.207",
       "arxivId": null,
       "pdf": "https://aclanthology.org/2022.findings-emnlp.207.pdf",
-      "citationCount": 18,
+      "citationCount": 19,
       "referenceCount": 0,
       "influentialCitationCount": 0,
       "source": "MANTa: Efficient Gradient-Based Tokenization for End-to-End Robust Language Modeling",
@@ -1386,7 +1386,7 @@
       "doi": "10.18653/v1/2023.emnlp-main.71",
       "arxivId": "2311.18034",
       "pdf": "https://aclanthology.org/2023.emnlp-main.71.pdf",
-      "citationCount": 30,
+      "citationCount": 31,
       "referenceCount": 31,
       "influentialCitationCount": 1,
       "source": "https://arxiv.org/abs/2311.18034",
@@ -2072,7 +2072,7 @@
       "doi": "10.18653/v1/2022.emnlp-main.379",
       "arxivId": "2401.05792",
       "pdf": "https://aclanthology.org/2022.emnlp-main.379.pdf",
-      "citationCount": 32,
+      "citationCount": 33,
       "referenceCount": 47,
       "influentialCitationCount": 5,
       "source": "https://arxiv.org/abs/2401.05792",
@@ -2612,9 +2612,9 @@
           "authorId": "2013656"
         },
         {
-          "name": "Hinrich Schutze",
-          "hIndex": 23,
-          "authorId": "2130001188"
+          "name": "Heike Adel",
+          "hIndex": 25,
+          "authorId": "145793834"
         }
       ],
       "affiliations": [
@@ -2671,7 +2671,7 @@
       "doi": "10.18653/2026.findings-emnlp.2021",
       "arxivId": "2607.02235",
       "pdf": "https://aclanthology.org/2026.findings-emnlp.2021.pdf",
-      "citationCount": 6,
+      "citationCount": 7,
       "referenceCount": 90,
       "influentialCitationCount": 0,
       "source": "https://arxiv.org/abs/2607.02235",
@@ -3409,7 +3409,7 @@
       "doi": "10.18653/V1/2020.COLING-MAIN.313",
       "arxivId": null,
       "pdf": "https://www.aclweb.org/anthology/2020.coling-main.313.pdf",
-      "citationCount": 310,
+      "citationCount": 312,
       "referenceCount": 126,
       "influentialCitationCount": 35,
       "source": "https://doi.org/10.18653/V1/2020.COLING-MAIN.313",
