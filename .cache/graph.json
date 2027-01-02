@@ -1,9 +1,11 @@
 {
-  "updatedAt": "2027-01-01T12:56:21.415Z",
+  "updatedAt": "2027-01-02T11:42:53.058Z",
   "graph": {
     "41c3acd6b81b746279f0dbb0f4052d8bef9f1c95": {
-      "fetchedAt": "2026-12-26",
-      "citedBy": [],
+      "fetchedAt": "2027-01-02",
+      "citedBy": [
+        "0815de60c8f83d16b9cdf0a3b0d912b17895f183"
+      ],
       "cites": [
         "fa46fc9196069be4ba6719cab20cd2f4b4fae884",
         "8546b1ade756761f056d849753f59cd5ed3d56c3",
@@ -41,8 +43,9 @@
       ]
     },
     "7d73071007bc7a36f80f0a6949b39ac7d14778c0": {
-      "fetchedAt": "2026-12-26",
+      "fetchedAt": "2027-01-02",
       "citedBy": [
+        "00a4e1e8a72cb0a5c534afab9fcf7a033d601981",
         "36ca701aaae887c6ee6c8c5d8b17c970bbb1f7bc",
         "ddb65d1ec1705f5005a96d23295a4b5776b1d121",
         "44c12603c411e0da743ea8677aa823f538296d24",
@@ -94,7 +97,7 @@
       ]
     },
     "90773e1251c7f1841320f4e6ebf2bf3df8dedc71": {
-      "fetchedAt": "2026-12-26",
+      "fetchedAt": "2027-01-02",
       "citedBy": [],
       "cites": [
         "17602dceab79d04840b39c32f6f9ab77a3ae6228",
@@ -118,7 +121,7 @@
       "citesStrong": []
     },
     "ddb65d1ec1705f5005a96d23295a4b5776b1d121": {
-      "fetchedAt": "2026-12-26",
+      "fetchedAt": "2027-01-02",
       "citedBy": [],
       "cites": [
         "4fe49e21bc595b63c9b5e70c1a5f0e5dc9159ef5",
@@ -172,7 +175,7 @@
       ]
     },
     "e8016f43554d8dd4a72e2e494f608dc97eed48cb": {
-      "fetchedAt": "2026-12-26",
+      "fetchedAt": "2027-01-02",
       "citedBy": [
         "4abd7a54258079f87d52cab7fbdae6f1bb793444",
         "c44144a8f1fbba6f7e1c9fb27ba67bec96833fc3"
@@ -1093,227 +1096,227 @@
     },
     "counts:17602dceab79d04840b39c32f6f9ab77a3ae6228": {
       "citationCount": 15,
-      "fetchedAt": "2026-12-31"
+      "fetchedAt": "2027-01-02"
     },
     "counts:cc55ac248b9bb049ebb14a5278b85b569382f590": {
       "citationCount": 32,
-      "fetchedAt": "2026-12-31"
+      "fetchedAt": "2027-01-02"
     },
     "counts:33c4b67d4d2088c7ec1a6bc11934d7b795b8b145": {
-      "citationCount": 71,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 72,
+      "fetchedAt": "2027-01-02"
     },
     "counts:4379bdfe184318eb50b11f5529005448d4be44ff": {
-      "citationCount": 277,
-      "fetchedAt": "2026-12-31"
+      "citationCount": 280,
+      "fetchedAt": "2027-01-02"
     },
     "counts:7b295803ea52535f514d321b8c9bf8a33d89b44c": {
-      "citationCount": 294,
-      "fetchedAt": "2026-12-31"
+      "citationCount": 295,
+      "fetchedAt": "2027-01-02"
     },
     "counts:c9629421113a3dda8b544e9eac3b174dc40eda4b": {
       "citationCount": 65,
-      "fetchedAt": "2026-12-31"
+      "fetchedAt": "2027-01-02"
     },
     "counts:152d380c07a0206e74f1474d98579266cf7e9b47": {
       "citationCount": 91,
-      "fetchedAt": "2026-12-31"
+      "fetchedAt": "2027-01-02"
     },
     "counts:13181b3614c97238ef35428ec9b94d79bd37e904": {
       "citationCount": 92,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:96a09e1ab9b01bc123fa9239eb35278b9d8a9e0f": {
       "citationCount": 103,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:750274c61a0936c9c9db32da659cddbcb227cf32": {
-      "citationCount": 252,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 255,
+      "fetchedAt": "2027-01-02"
     },
     "counts:83a820fe19944a7621238b8cfcc0b8a0cbc0f4b6": {
-      "citationCount": 849,
-      "fetchedAt": "2026-12-31"
+      "citationCount": 851,
+      "fetchedAt": "2027-01-02"
     },
     "counts:61f901bd1b59628c5fbd388c5594c34057b4b53e": {
       "citationCount": 153,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:285c165c81fc9275955147a892b9a039ec8b1052": {
-      "citationCount": 2328,
-      "fetchedAt": "2026-12-31"
+      "citationCount": 2336,
+      "fetchedAt": "2027-01-02"
     },
     "counts:59d823fc9877f8d448ac4c2d90e38051026e3201": {
-      "citationCount": 20258,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 20516,
+      "fetchedAt": "2027-01-02"
     },
     "counts:fcef2258a963f3d3984a486185ddc4349c43aa35": {
-      "citationCount": 119615,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 120358,
+      "fetchedAt": "2027-01-02"
     },
     "counts:4fe49e21bc595b63c9b5e70c1a5f0e5dc9159ef5": {
       "citationCount": 6,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:e2c04cf3f96c5579112a1aa7a4655489daefb34e": {
       "citationCount": 3,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:7d73071007bc7a36f80f0a6949b39ac7d14778c0": {
-      "citationCount": 6,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 7,
+      "fetchedAt": "2027-01-02"
     },
     "counts:36c6e18ed4dc74075cba01182eeff9dc3113014e": {
       "citationCount": 11,
-      "fetchedAt": "2026-12-31"
+      "fetchedAt": "2027-01-02"
     },
     "counts:95d04c501e1f71f8be3430a861e91789d474cbfd": {
       "citationCount": 30,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:4c7d52358156e598e069f651271bd11f49b23f79": {
-      "citationCount": 179,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 185,
+      "fetchedAt": "2027-01-02"
     },
     "counts:653b0b997f3ea32f15a81128fc6daeea04d1fa87": {
-      "citationCount": 246,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 249,
+      "fetchedAt": "2027-01-02"
     },
     "counts:e310137501ec7e91e4b3d6fbc85da3c15edb9855": {
       "citationCount": 39,
-      "fetchedAt": "2026-12-31"
+      "fetchedAt": "2027-01-02"
     },
     "counts:2235420149c8f839e29d4cf8df1894d7a9f3de37": {
       "citationCount": 21,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:7f5331294fe5e94f145a7129efac50b801099aa1": {
-      "citationCount": 470,
-      "fetchedAt": "2026-12-31"
+      "citationCount": 479,
+      "fetchedAt": "2027-01-02"
     },
     "counts:fc76a9de53afcf734aed432d2ee3fd29e73bb970": {
       "citationCount": 17,
-      "fetchedAt": "2026-12-31"
+      "fetchedAt": "2027-01-02"
     },
     "counts:c84fd9a445f0c9cbab900ec3638ad832fa4fde32": {
       "citationCount": 60,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:d0e2e6c98a7b2c8360aa091c0dc0a270edec8468": {
-      "citationCount": 32,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 33,
+      "fetchedAt": "2027-01-02"
     },
     "counts:be1cd3f0309afdb43223961d115b1316a09d5718": {
-      "citationCount": 30,
-      "fetchedAt": "2026-12-31"
+      "citationCount": 31,
+      "fetchedAt": "2027-01-02"
     },
     "counts:eb44ce1f7e1f4deac10f6e7009e2073f1eb0b3e4": {
-      "citationCount": 956,
-      "fetchedAt": "2026-12-31"
+      "citationCount": 959,
+      "fetchedAt": "2027-01-02"
     },
     "counts:ed8306efe54cd507f299f3f7e8fb8b5cd9ba2cd4": {
       "citationCount": 10,
-      "fetchedAt": "2026-12-31"
+      "fetchedAt": "2027-01-02"
     },
     "counts:420daaec9d0e3bbf3c4d945e0c63ca5aa217373b": {
-      "citationCount": 312,
-      "fetchedAt": "2026-12-31"
+      "citationCount": 315,
+      "fetchedAt": "2027-01-02"
     },
     "counts:fcf34c027be1828a081079165cc99864589c7a56": {
       "citationCount": 3,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:66aa16f49ad4dcfd30655fe51fd736a93fef40a4": {
       "citationCount": 53,
-      "fetchedAt": "2026-12-31"
+      "fetchedAt": "2027-01-02"
     },
     "counts:5a3c1afe73d8bcc8288d17cb17be2baec8a98464": {
-      "citationCount": 2063,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 2090,
+      "fetchedAt": "2027-01-02"
     },
     "counts:24a4657b614a4a3037bf045cc1ded0548771c148": {
-      "citationCount": 141,
-      "fetchedAt": "2026-12-31"
+      "citationCount": 142,
+      "fetchedAt": "2027-01-02"
     },
     "counts:c08c2fd7b269bd9d6c1162adc3b059cdf21d40a6": {
       "citationCount": 206,
-      "fetchedAt": "2026-12-31"
+      "fetchedAt": "2027-01-02"
     },
     "counts:9fbc16debacc5cd9b3188b7ecb73f846c3fd8b97": {
       "citationCount": 20,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:789b8487da7188442085983caba3ffaae05531e9": {
-      "citationCount": 1013,
-      "fetchedAt": "2026-12-31"
+      "citationCount": 1017,
+      "fetchedAt": "2027-01-02"
     },
     "counts:78d9f4a6bc0f53d0594a752f0934a3689b4460d8": {
-      "citationCount": 290,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 291,
+      "fetchedAt": "2027-01-02"
     },
     "counts:66b535ef5ee7e0e4bc176f77c31f78d571ea1efe": {
       "citationCount": 125,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:06dff9abd1c48fe1dd6b7eb4defe6ec182e9a488": {
-      "citationCount": 72,
-      "fetchedAt": "2026-12-31"
+      "citationCount": 73,
+      "fetchedAt": "2027-01-02"
     },
     "counts:6fec3e579c7cd4f13bdabbee2b6ac2e8ff5941c6": {
-      "citationCount": 10404,
-      "fetchedAt": "2026-12-31"
+      "citationCount": 10455,
+      "fetchedAt": "2027-01-02"
     },
     "counts:9d7902e834d5d1d35179962c7a5b9d16623b0d39": {
-      "citationCount": 1624,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 1655,
+      "fetchedAt": "2027-01-02"
     },
     "counts:c17985a669522e7e85ae3d34754c7df49c7187d1": {
-      "citationCount": 551,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 554,
+      "fetchedAt": "2027-01-02"
     },
     "counts:5f0bc5273dec29fa6d3bbd743e0190f8de58d582": {
-      "citationCount": 506,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 513,
+      "fetchedAt": "2027-01-02"
     },
     "counts:88bd75ce3ce22ed85bf9271877aa85da7b7bb312": {
-      "citationCount": 603,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 602,
+      "fetchedAt": "2027-01-02"
     },
     "counts:1c3112ef8a346b9817382ed34a8c146c53d5bcf5": {
-      "citationCount": 1787,
-      "fetchedAt": "2026-12-31"
+      "citationCount": 1789,
+      "fetchedAt": "2027-01-02"
     },
     "counts:2b6c68e0cb1a6a6e4092cc335cc0110d3583e035": {
       "citationCount": 50,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:32d615696d1b496c52f371900a88272b1b8f00d8": {
       "citationCount": 38,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:2793bce86861924266d80bac45f95a519062a5d8": {
-      "citationCount": 8,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 10,
+      "fetchedAt": "2027-01-02"
     },
     "counts:df2b0e26d0599ce3e70df8a9da02e51594e0e992": {
-      "citationCount": 129667,
-      "fetchedAt": "2026-12-31"
+      "citationCount": 129883,
+      "fetchedAt": "2027-01-02"
     },
     "counts:2ba4301ffe2fc4d725722ea6b39904cafd45ec3c": {
-      "citationCount": 178,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 190,
+      "fetchedAt": "2027-01-02"
     },
     "counts:bc38590afcac91c6a56349af80c0bed5850735c9": {
-      "citationCount": 122,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 124,
+      "fetchedAt": "2027-01-02"
     },
     "counts:8298b1d520e49700bb146b0c11c15cf5770dbf98": {
       "citationCount": 16,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:1d0635cda34b8af995313848a0c42bac6efe79ec": {
-      "citationCount": 3520,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 3529,
+      "fetchedAt": "2027-01-02"
     },
     "counts:7bc56b12f55e144738d9a04b4b7968f5bb053726": {
       "citationCount": 62,
@@ -1336,8 +1339,8 @@
       "fetchedAt": "2026-12-26"
     },
     "counts:1ab1d9ca27f31fab7c00e80ba1bf9b28ce75ca6e": {
-      "citationCount": 59,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 60,
+      "fetchedAt": "2027-01-02"
     },
     "counts:fbf7c1386a188157cdee15e92a5b193ab17d68a7": {
       "citationCount": 23,
@@ -1352,8 +1355,8 @@
       "fetchedAt": "2026-12-26"
     },
     "counts:3a1a9ef603fd245fd9732064e5756efc82c797b1": {
-      "citationCount": 145,
-      "fetchedAt": "2026-12-31"
+      "citationCount": 146,
+      "fetchedAt": "2027-01-02"
     },
     "counts:ffa62b841c97ed258079cc68a5eff1b830d527b6": {
       "citationCount": 4,
@@ -1388,8 +1391,8 @@
       "fetchedAt": "2026-12-31"
     },
     "counts:763a2c057f529bfd3bf417fa60d93b3d5b219068": {
-      "citationCount": 309,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 312,
+      "fetchedAt": "2027-01-02"
     },
     "counts:687b13c44f849d23c2496996b5da83e706094db9": {
       "citationCount": 1257,
@@ -1440,8 +1443,8 @@
       "fetchedAt": "2026-12-26"
     },
     "counts:877cdaf4b4aca65ebcf82b749160925374eae00b": {
-      "citationCount": 136,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 137,
+      "fetchedAt": "2027-01-02"
     },
     "counts:7b5e31257f01aba987f16e175a3e49e00a5bd3bb": {
       "citationCount": 1174,
@@ -1469,7 +1472,7 @@
     },
     "counts:dc6f2dc99181026a8d5a07fd403393d307d5fd8d": {
       "citationCount": 28,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:f04e28925b235cf0b98465d2f501fdcdea7d56a3": {
       "citationCount": 36,
@@ -1493,195 +1496,195 @@
     },
     "counts:fa46fc9196069be4ba6719cab20cd2f4b4fae884": {
       "citationCount": 24,
-      "fetchedAt": "2026-12-31"
+      "fetchedAt": "2027-01-02"
     },
     "counts:8546b1ade756761f056d849753f59cd5ed3d56c3": {
       "citationCount": 32,
-      "fetchedAt": "2026-12-31"
+      "fetchedAt": "2027-01-02"
     },
     "counts:9f0b7a855024d4dc7dffed0970b2386ef6b6369a": {
       "citationCount": 3,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:60faf6805c50cd71e8414b0e795966ebed525d46": {
       "citationCount": 28,
-      "fetchedAt": "2026-12-31"
+      "fetchedAt": "2027-01-02"
     },
     "counts:f6e39cee044a03747fbb4b20e335b640b43b884c": {
-      "citationCount": 816,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 835,
+      "fetchedAt": "2027-01-02"
     },
     "counts:616499127a049611bb9a58564fce5763d2724736": {
-      "citationCount": 131,
-      "fetchedAt": "2026-12-31"
+      "citationCount": 132,
+      "fetchedAt": "2027-01-02"
     },
     "counts:ff66800d0f0879e2776a0410173b37b3e64ca51e": {
-      "citationCount": 174,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 178,
+      "fetchedAt": "2027-01-02"
     },
     "counts:7cf4fc08c9d5a76cc9ba131884610a58336fab0c": {
-      "citationCount": 154,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 157,
+      "fetchedAt": "2027-01-02"
     },
     "counts:43d5c7810e2c983582da3ee947034f8bcb8d219d": {
       "citationCount": 46,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:cd2f4aaf98bb1e020cff310000c8049d3460c54e": {
-      "citationCount": 628,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 638,
+      "fetchedAt": "2027-01-02"
     },
     "counts:7f29d01468002a9eabe0eed79793a8c95ba2867d": {
       "citationCount": 20,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:931cd6691106ab65289ece224417a3782610a0bb": {
       "citationCount": 63,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:fd6ade42ad3e0b9ffe418a37c4cb4b16346d90b7": {
-      "citationCount": 349,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 353,
+      "fetchedAt": "2027-01-02"
     },
     "counts:ea3e18c7b10a137d495054682c055a80b5be768c": {
       "citationCount": 660,
-      "fetchedAt": "2026-12-31"
+      "fetchedAt": "2027-01-02"
     },
     "counts:b4bfadfca9742bb3ee98a0cd322d5ce4e59a3ceb": {
-      "citationCount": 3988,
-      "fetchedAt": "2026-12-31"
+      "citationCount": 3995,
+      "fetchedAt": "2027-01-02"
     },
     "counts:5503ed99ad2a536e00508432e87553786e1eaa3f": {
-      "citationCount": 309,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 311,
+      "fetchedAt": "2027-01-02"
     },
     "counts:5ec85a0d88adcc4344bb5cc81b0d1aef9bcd8dcc": {
-      "citationCount": 897,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 900,
+      "fetchedAt": "2027-01-02"
     },
     "counts:d7da009f457917aa381619facfa5ffae9329a6e9": {
-      "citationCount": 37033,
-      "fetchedAt": "2026-12-31"
+      "citationCount": 37075,
+      "fetchedAt": "2027-01-02"
     },
     "counts:5bac9cd9e2c22cbb3802d314de83247326463750": {
       "citationCount": 3,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:0e28aafc0d2fb34350404b4b8fbbb7138976c6ec": {
       "citationCount": 14,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:e113f849feab96255b17b73ea5bca064174765e5": {
-      "citationCount": 182,
-      "fetchedAt": "2026-12-31"
+      "citationCount": 183,
+      "fetchedAt": "2027-01-02"
     },
     "counts:81aace0e90c6a962059b117c24db0d856f340f41": {
-      "citationCount": 452,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 453,
+      "fetchedAt": "2027-01-02"
     },
     "counts:058b71ad01f671d12b78fd0bf0d52e3da2064821": {
       "citationCount": 6,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:94b08de33fe79e4d156da1613f3685d0280f5704": {
       "citationCount": 20,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:b97082d1d14a56a7143413adbc6daa2a246f0552": {
       "citationCount": 16,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:023ab1811660c744626f849d1b35eb3aac7a96ca": {
       "citationCount": 6,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:4fd7dfbb3400ce60cdedfb679185c35f41bdde62": {
-      "citationCount": 143,
-      "fetchedAt": "2026-12-31"
+      "citationCount": 144,
+      "fetchedAt": "2027-01-02"
     },
     "counts:ec6c8e547141b4250f87ee07d93f424faf7e2921": {
       "citationCount": 43,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:523c76d2c4f93278f8aa3db13fe7d68bd2f17ad4": {
       "citationCount": 18,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:525988a0bba936ac21a3210a5e91948741116bd9": {
       "citationCount": 30,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:010e566d97d8e70060eb63a18828bdfde426a333": {
-      "citationCount": 54,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 55,
+      "fetchedAt": "2027-01-02"
     },
     "counts:338da2650fbee5b35d1e37b16c2603b466eea962": {
-      "citationCount": 258,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 260,
+      "fetchedAt": "2027-01-02"
     },
     "counts:871b196639337f5d5b7da2ae9d747583a1bc484e": {
       "citationCount": 481,
-      "fetchedAt": "2026-12-31"
+      "fetchedAt": "2027-01-02"
     },
     "counts:4724ebee34ca2cd0a19c3a1ddb83d6d870dd7904": {
-      "citationCount": 406,
-      "fetchedAt": "2026-12-31"
+      "citationCount": 407,
+      "fetchedAt": "2027-01-02"
     },
     "counts:fd9e0fc8753f5b2c7af5f5ce03d819e48332925c": {
       "citationCount": 36,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:641a9749fe546a02bbab9a86bfc91492db1c3bc5": {
-      "citationCount": 2482,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 2498,
+      "fetchedAt": "2027-01-02"
     },
     "counts:3b2538f84812f434c740115c185be3e5e216c526": {
-      "citationCount": 404,
-      "fetchedAt": "2026-12-31"
+      "citationCount": 406,
+      "fetchedAt": "2027-01-02"
     },
     "counts:28db21ed40d156dae8e9deb196c69110672867dc": {
       "citationCount": 20,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:12de9065879ccfaafd5f719efa42401d79c23380": {
       "citationCount": 60,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:007846f38c7a93225412895b4d079a289657248e": {
       "citationCount": 26,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:a993de8495a99b370f2de9f4f44cf93d2cd53542": {
       "citationCount": 11,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:af053bbb2a9ed53d73f5ab22a804720b0887c927": {
       "citationCount": 86,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:e073a7c5a6418d96fc16d8337a6056a457e75c1e": {
-      "citationCount": 10137,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 10162,
+      "fetchedAt": "2027-01-02"
     },
     "counts:48ad1294b2d4b30d839f2f0312fec670d269c19c": {
       "citationCount": 7,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:c1deacc9a85dbb59b636e49fc13b26ac1a1e156c": {
       "citationCount": 29,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:4084a7605b87306b5d688d215b4fbfb4e55dd8b3": {
       "citationCount": 414,
-      "fetchedAt": "2026-12-31"
+      "fetchedAt": "2027-01-02"
     },
     "counts:39f9e349fbb1514bc236bd6d57ce55ce87e40650": {
       "citationCount": 19,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:63aa5073ce839c26b3d505200e5ef78d875f91c0": {
-      "citationCount": 220,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 221,
+      "fetchedAt": "2027-01-02"
     },
     "counts:097eadf1183078fc657a5edb0f90ae66bd8f0581": {
       "citationCount": 31,
@@ -1721,7 +1724,7 @@
     },
     "counts:2296629527ebbd6f8c897df7cf5cdbac3f0cc15b": {
       "citationCount": 468,
-      "fetchedAt": "2026-12-31"
+      "fetchedAt": "2027-01-02"
     },
     "counts:c294e1a195f6dec6f1a76b8c20894598dd96865c": {
       "citationCount": 2,
@@ -2220,8 +2223,8 @@
       "fetchedAt": "2026-12-19"
     },
     "counts:25ca4a36df2955b345634b5f8a6b6bb66a774b3c": {
-      "citationCount": 2279,
-      "fetchedAt": "2026-12-29"
+      "citationCount": 2282,
+      "fetchedAt": "2027-01-02"
     },
     "counts:4c634317136f6ce4fd18e5aa176ddf91ea5be0f1": {
       "citationCount": 8,
@@ -2488,8 +2491,8 @@
       "fetchedAt": "2026-12-19"
     },
     "counts:f3b96ef2dc1fc5e14982f1b963db8db6a54183bb": {
-      "citationCount": 3234,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 3242,
+      "fetchedAt": "2027-01-02"
     },
     "counts:ad4a463fbe6f8e4797f10ea585340418725b800b": {
       "citationCount": 46,
@@ -10997,8 +11000,8 @@
       "fetchedAt": "2026-12-31"
     },
     "counts:cc49514a9859ae171a7cd7eaae111990605a5e4e": {
-      "citationCount": 318,
-      "fetchedAt": "2026-12-31"
+      "citationCount": 319,
+      "fetchedAt": "2027-01-02"
     },
     "counts:e8df1cf6742b50a15500b8dd3dde3942e9c91418": {
       "citationCount": 394,
@@ -12713,8 +12716,8 @@
       "fetchedAt": "2026-12-31"
     },
     "counts:a3679779ee951be3f8d0ca1738a8bef7adcda185": {
-      "citationCount": 186,
-      "fetchedAt": "2026-12-31"
+      "citationCount": 187,
+      "fetchedAt": "2027-01-02"
     },
     "counts:502d9a603f64fdff1754007c7e4fb2213dd7f659": {
       "citationCount": 18,
@@ -14081,8 +14084,8 @@
       "fetchedAt": "2026-12-31"
     },
     "counts:9da8ea6466d7142703d8771d8dcea44e19304abb": {
-      "citationCount": 22839,
-      "fetchedAt": "2026-12-31"
+      "citationCount": 22953,
+      "fetchedAt": "2027-01-02"
     },
     "counts:7da75dfb4a3078cdb78fad30b5343daad431599f": {
       "citationCount": 32,
@@ -14118,63 +14121,63 @@
     },
     "counts:faa2f8fa727b2c09cc746ddabedea8898566a4f8": {
       "citationCount": 6,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:591332975662dea00ecf8e0fb6820bb0974164e8": {
       "citationCount": 3,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:b2dab488cb2b908350bb435492c70d33689deaca": {
       "citationCount": 15,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:2a609a89709d353d0b67be2babaafb5ee9e1188a": {
-      "citationCount": 2095,
-      "fetchedAt": "2026-12-31"
+      "citationCount": 2123,
+      "fetchedAt": "2027-01-02"
     },
     "counts:71bd93626ac1b3533f2cdbd82da40ceb2be969b1": {
       "citationCount": 72,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:8114c2ececb5d6fd960bbb152eff9fed37e920a3": {
-      "citationCount": 87,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 90,
+      "fetchedAt": "2027-01-02"
     },
     "counts:975a546b207b399fa5ef44952eefe48b97b200c2": {
-      "citationCount": 62,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 63,
+      "fetchedAt": "2027-01-02"
     },
     "counts:68a403cd5c876f24c9b84aaff3cad4fc0fea029c": {
       "citationCount": 37,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:dbcced1c0f3b01f66f1dc1b820f084d440b28d1e": {
       "citationCount": 176,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:3dd76ee75af28cff07a51f4f029b0fdc90007e4d": {
       "citationCount": 33,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:2cbb8de53759e75411bc528518947a3094fbce3a": {
-      "citationCount": 6990,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 7057,
+      "fetchedAt": "2027-01-02"
     },
     "counts:6b2dce1baac5c70ad8fac19d6bd944e5596954b3": {
-      "citationCount": 29,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 31,
+      "fetchedAt": "2027-01-02"
     },
     "counts:52420f18e63ed04b8d7ee31f12293c0edc2b4f11": {
       "citationCount": 28,
-      "fetchedAt": "2026-12-26"
+      "fetchedAt": "2027-01-02"
     },
     "counts:f07842338ba08748f0a9eb3dcda277dd85ab78df": {
-      "citationCount": 148,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 150,
+      "fetchedAt": "2027-01-02"
     },
     "counts:0d7094b25cdab35c326747ff2c6c677e328ffa85": {
-      "citationCount": 516,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 519,
+      "fetchedAt": "2027-01-02"
     },
     "counts:7813ce9379fc76e83e3ece87ae2129dcdd25ca9c": {
       "citationCount": 873,
@@ -14213,8 +14216,8 @@
       "fetchedAt": "2026-12-31"
     },
     "counts:fcd29e431b5522e98b6bb94dcb1fc758c9942685": {
-      "citationCount": 2068,
-      "fetchedAt": "2026-12-31"
+      "citationCount": 2073,
+      "fetchedAt": "2027-01-02"
     },
     "counts:dad0dec5a94c86812c1218e5a116bbbe172cfa93": {
       "citationCount": 315,
@@ -14693,8 +14696,8 @@
       "fetchedAt": "2026-12-22"
     },
     "counts:bc88b5fe5e1a219a880006027053e6f9913d9924": {
-      "citationCount": 351,
-      "fetchedAt": "2026-12-26"
+      "citationCount": 352,
+      "fetchedAt": "2027-01-02"
     },
     "counts:ad2f06f572281068609dfb0881c8f95c61447fb8": {
       "citationCount": 36,
