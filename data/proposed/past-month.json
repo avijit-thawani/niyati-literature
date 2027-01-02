@@ -1,0 +1,16 @@
+{
+  "window": "past month",
+  "proposedAt": "2027-01-02T11:42:57.567Z",
+  "papers": [
+    {
+      "id": "8510a4786fecf960f034428447999dfdfc3731ea",
+      "link": "https://arxiv.org/abs/2612.15402",
+      "title": "MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing"
+    },
+    {
+      "id": "24fac6db1244740214e5cb885b73f3ec15a65fe7",
+      "link": "https://arxiv.org/abs/2612.36379",
+      "title": "The Multilingual Alignment Paradox: Preference Conflict Hurts Alignment but Prevents Language Collapse"
+    }
+  ]
+}
